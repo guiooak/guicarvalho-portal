@@ -1,6 +1,6 @@
 # Gui Carvalho Portal — Visual Direction
 
-The visual brief for the mockup (see [mockup.md](mockup.md)), agreed during the design brainstorm. It defines the look and feel; exact values (fonts, shades, scales) are settled in the style guide.
+The visual brief for the mockup (see [mockup.md](mockup.md)), agreed during the design brainstorm. Later layout and component decisions (the "Caderno" notebook layout, Vida/Tech groups, code-screenshot covers, the back-cover footer, the falling newsletter note) are logged in [../decisions.md](../decisions.md). It defines the look and feel; exact values (fonts, shades, scales) are settled in the style guide.
 
 ## In one sentence
 

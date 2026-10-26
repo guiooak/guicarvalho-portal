@@ -51,7 +51,7 @@ LOCALES = {
 Examples:
 
 - `/br/viva/psicologo-e-so-para-doidos` (identical to the current URL → no SEO loss)
-- `/en/live/psychologist-is-only-for-crazy-people`
+- `/en/living/therapy-is-only-for-crazy-people`
 - `/br/apps`, `/en/apps`, `/br/sobre`, `/en/about`
 
 `/` renders the home page in the default locale (pt-BR), with no automatic redirect based on `Accept-Language` (Google recommends against redirecting). A subtle notice offers the other version when the browser prefers another language.
@@ -61,7 +61,7 @@ Examples:
 Translatable entities follow a **base record + one translation record per locale** pattern:
 
 - `Post` (shared data: category, cover image, status, author) → `PostTranslation` (`locale`, `title`, `slug`, `excerpt`, ActionText `body`, `seo_title`, `seo_description`, `published_at`).
-- `Category` → `CategoryTranslation` (`locale`, `name`, `slug`).
+- `Category` (`group`: `vida` | `tech`) → `CategoryTranslation` (`locale`, `name`, `slug`).
 - `Tag` → `TagTranslation` (`locale`, `name`, `slug`).
 - `App` → `AppTranslation` (`locale`, `name`, `tagline`, ActionText `description`).
 - `Page` (About, etc.) → `PageTranslation`.
@@ -69,6 +69,10 @@ Translatable entities follow a **base record + one translation record per locale
 A post may exist in a single language (the old articles will be pt-BR only at first). Each locale's listings only show content with a published translation in that locale.
 
 Interface strings live in `config/locales/<locale>.yml` (standard Rails I18n).
+
+### Blog groups
+
+Posts belong to one of two groups of equal weight through their category: **Vida** (en: Life; every post migrated from WordPress) and **Tech** (code and front-end). A site setting (`tech_visible`, toggled in the admin and only allowed once a Tech post is published) controls whether the Tech group shows up: the home's Tech band, the blog's Tudo · Vida · Tech switch, the tech categories and the newsletter group choice. Group pages: `/br/vida`, `/br/tech`, `/en/life`, `/en/tech`.
 
 ### Multilingual SEO
 
@@ -99,15 +103,15 @@ Subscribers live in the **portal's Postgres**. SendGrid is only the transport, s
 
 ### Models
 
-- `Subscriber`: `email`, `locale`, `status` (`pending` | `confirmed` | `unsubscribed` | `bounced` | `spam_reported`), `confirmation_token`, `confirmed_at`, `unsubscribed_at`, `source`, `consent_ip`.
-- `Broadcast`: `post_id`, `locale`, `subject`, `status` (`draft` | `sending` | `sent`), `sent_at`, `recipients_count`.
+- `Subscriber`: `email`, `locale`, `groups` (array of `vida` / `tech`, both by default), `status` (`pending` | `confirmed` | `unsubscribed` | `bounced` | `spam_reported`), `confirmation_token`, `confirmed_at`, `unsubscribed_at`, `source`, `consent_ip`.
+- `Broadcast`: `post_id`, `locale`, `group` (from the post), `subject`, `status` (`draft` | `sending` | `sent`), `sent_at`, `recipients_count`.
 - `EmailEvent`: `subscriber_id`, `broadcast_id`, `sg_message_id`, `event`, `occurred_at`, `payload` (jsonb).
 
 ### Flow
 
-1. Sign-up form in the footer → confirmation email → confirmation (double opt-in, LGPD compliance).
+1. Sign-up note (a modal opened from the header, the footer or the phone menu; the reader ticks Vida, Tech or both once Tech is visible) → confirmation email → confirmation (double opt-in, LGPD compliance).
 2. The admin publishes a post and clicks **Send newsletter** (manual send, never automatic).
-3. A job creates the `Broadcast`, splits the confirmed subscribers of that locale into batches of up to 1000 and calls the Mail Send API.
+3. A job creates the `Broadcast`, splits the confirmed subscribers of that locale who receive the post's group into batches of up to 1000 and calls the Mail Send API.
 4. SendGrid's Event Webhook (`POST /webhooks/sendgrid`, signature verified) records events and updates the subscriber status on bounce, spam report and unsubscribe.
 
 ### Requirements
