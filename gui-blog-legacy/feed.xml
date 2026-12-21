@@ -1,0 +1,1054 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Gui Carvalho Blog</title>
+	<atom:link href="https://guicarvalho.com.br/feed/" rel="self" type="application/rss+xml" />
+	<link>https://guicarvalho.com.br</link>
+	<description>Histórias, dicas, engenharia de software, músicas, coaching, etc. Blog do Guilherme Carvalho.</description>
+	<lastBuildDate>Thu, 12 Jan 2023 14:45:47 +0000</lastBuildDate>
+	<language>pt-BR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=5.6.24</generator>
+
+<image>
+	<url>https://guicarvalho.com.br/wp-content/uploads/2016/09/cropped-guilherme-carvalho-fav-icon-v1.2.2-32x32.png</url>
+	<title>Gui Carvalho Blog</title>
+	<link>https://guicarvalho.com.br</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Um turbo para metas pessoais</title>
+		<link>https://guicarvalho.com.br/br/gestao-de-tempo/um-turbo-para-metas-pessoais/</link>
+					<comments>https://guicarvalho.com.br/br/gestao-de-tempo/um-turbo-para-metas-pessoais/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sat, 13 Feb 2021 19:28:25 +0000</pubDate>
+				<category><![CDATA[Gestão de tempo]]></category>
+		<category><![CDATA[gestão pessoal]]></category>
+		<category><![CDATA[gráfico burndown]]></category>
+		<category><![CDATA[gráfico gantt]]></category>
+		<category><![CDATA[metas pessoais]]></category>
+		<category><![CDATA[planilha]]></category>
+		<category><![CDATA[roadmap]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=752</guid>
+
+					<description><![CDATA[<p>Depois de falhar bastante com metas pessoais, resolvi criar uma ferramenta para me gerenciar melhor, e tem funcionado bem.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/gestao-de-tempo/um-turbo-para-metas-pessoais/">Um turbo para metas pessoais</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<h2>A planilha</h2>
+
+
+
+<p>Esta planilha está pré-configurada para atividades que serão realizadas no ano de 2021 e proporciona uma visão gráfica de projeção de tarefas ao longo dos meses (mais conhecida como <em><a href="https://www.ibccoaching.com.br/portal/entenda-o-que-e-roadmap-estrategico-e-como-ele-pode-ser-util-no-seu-negocio/" target="_blank" rel="noreferrer noopener">visão de roadmap</a></em>). Além disso, ela possui também um painel de controle que mostra métricas bem simples do andamento de seu plano como um todo.</p>
+
+
+
+<p>Se interessou? Manda ver e clique aqui embaixo para poder acessá-la. Já nela, você poderá ir no menu &#8220;<em>Arquivo</em>&#8221; &gt; &#8220;<em>Fazer uma cópia</em>&#8221; para poder ter sua própria cópia e utilizá-la como quiser. Ah, e é gratuita. </p>
+
+
+
+<p><em>Atualização: Planilha foi atualizada para funcionar no ano de 202</em>3</p>
+
+
+
+<p class="has-text-align-center"><a href="https://docs.google.com/spreadsheets/d/1PmYPTx9ZQ_ZkeOoQmOtz5ECROw9omRdHyoiTENaOvhM/edit#gid=107677454" target="_blank" rel="noreferrer noopener" class="btn btn-babyBlue">Acessar Planilha</a></p>
+
+
+
+<h2>Por que a criei?</h2>
+
+
+
+<p>Quem me conhece bem sabe que tenho meu lado metódico e, num geral, bem organizado. E por uma ironia (ou não), minhas metas de cada ano eram nada mais do que uma singela lista de coisas para serem feitas.&nbsp;</p>
+
+
+
+<p>No entanto, percebi que durante 2020 não dei devida atenção para minhas metas e, consequentemente, não atingi nem metade delas (assim como já acontecia nos anos anteriores). Por isso senti falta de algo mais elaborado para que eu pudesse&nbsp;aumentar as chances delas serem concluídas.</p>
+
+
+
+<h2>Quais problemas ela resolve?</h2>
+
+
+
+<p>Vou citar alguns dos problemas que notei utilizando minha antiga lista, e como tive a intenção de solucionar com este novo formato. </p>
+
+
+
+<h3>Falta de transparência do plano</h3>
+
+
+
+<p>Em uma simples lista, é mais difícil de ter noção de quando cada tarefa deve ser feita. Já a planilha te dá visibilidade do andamento em tempo real do seu próprio plano (*), possibilitando ajustes no plano com bastante antecedência. Utilizando-a da forma correta, pode até ser que você não atinja nenhuma meta ao fim do ano, mas com certeza isso não será uma surpresa quando você chegar lá.</p>
+
+
+
+<p>(*) Essa visibilidade só funcionará se você mantê-la atualizada e preenche-la da forma correta. </p>
+
+
+
+<h3>Dificuldade em estabelecer prioridades</h3>
+
+
+
+<p>Utilizando a lista, era natural eu ter tantas metas soltas na minha cabeça que aquela velha pedra no sapato chamada <strong>ansiedade</strong> acabava aparecendo. Por isso, organizar as tarefas em colunas dos meses me fez entender o que <strong>não</strong> deve ser feito neste momento, pois nela precisamos enfileirar tudo e fazer o mínimo de coisas ao mesmo tempo. </p>
+
+
+
+<p>Por isso, organizar todas as atividades do ano na <em>Visão de Roadmap</em> me ajudou bastante a entender que agora eu <strong>não</strong> preciso ocupar minha cabeça com o que está planejado para setembro, por exemplo. Ao invés, devo me ocupar com o que está planejado apenas para fevereiro (que é o mês atual enquanto escrevo este texto).</p>
+
+
+
+<p>Quem quiser saber mais a respeito desta visão, basta procurar sobre o <em>Gráfico de Gantt</em> ou mesmo ler <a href="https://artia.com/blog/grafico-de-gantt-o-que-e-para-que-serve-e-como-montar-o-seu/" target="_blank" rel="noreferrer noopener">este artigo a respeito</a>, pois esta visão é apenas uma representação deste gráfico. </p>
+
+
+
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="1024" height="330" src="https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18-1024x330.png" alt="Visão de Roadmap para Controle de Metas Pessoais" data-id="782" data-full-url="https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18.png" data-link="https://guicarvalho.com.br/captura-de-tela-2021-02-04-as-09-29-18/" class="wp-image-782" srcset="https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18-1024x330.png 1024w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18-300x97.png 300w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18-768x247.png 768w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18-1536x495.png 1536w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Captura-de-Tela-2021-02-04-às-09.29.18.png 1658w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="blocks-gallery-item__caption">Visão de Roadmap</figcaption></figure></li></ul></figure>
+
+
+
+<h3>Velocidade de execução inferior ao esperado</h3>
+
+
+
+<p>Outro problema que já tive bastante foi chegar pouco antes de finalizar o prazo e perceber que ainda existia metade (ou mais) das atividades para serem feitas. Isso quer dizer que eu estava indo mais devagar do que eu precisaria para finalizar tudo no prazo esperado. E percebi tarde demais.</p>
+
+
+
+<p>Nesse aspecto, a planilha ajuda bastante através do <em>Painel de Controle</em> (<em>Dashboard</em>) que exibe gráficos que informam o quanto o plano está com tendência de atraso, mesmo se você estiver nos primeiros dias do ano. </p>
+
+
+
+<p>Com isso, você consegue antecipar bastante um possível atraso e realizar ajustes em sua rotina, ou talvez até mesmo no plano para que ele seja concluído com sucesso.</p>
+
+
+
+<p>Por exemplo, quando perceber que a chance de atraso está alta, você pode talvez atuar da seguinte forma:</p>
+
+
+
+<ul><li>Procurar alguma forma de aumentar a velocidade que executa as tarefas (se tornando mais eficiente ou pedindo ajuda a alguém); </li><li>Pode também aumentar o tempo dedicado às tarefas;</li><li>Ou, pode até mesmo replanejar e reduzir a quantidade de metas para o ano quando a chance de atraso estiver muito alta. </li></ul>
+
+
+
+<p>Entre outras formas que forem cabíveis. O importante é evitar a surpresa desagradável no fim do ano junto com aquela sensação ruim de fracasso.</p>
+
+
+
+<p>O gráfico <em>Burndown</em> junto com o <em>Índice de Potencial de Atraso</em> ajudam bastante nesse aspecto, pois eles se alimentam do <em>Status</em> e <em>Data de finalização</em> de suas atividades e demostram se você está dentro ou fora da média esperada.</p>
+
+
+
+<p>Se quiser saber mais sobre o gráfico <em>Burndown</em>, <a href="https://www.youtube.com/watch?v=ggWCGy2k6zY&amp;t=14s" target="_blank" rel="noreferrer noopener">este vídeo de 1min</a> explica ele de forma bem objetiva.</p>
+
+
+
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="787" height="220" src="https://guicarvalho.com.br/wp-content/uploads/2021/02/burdown-roadmap-dashboard-gui-carvalho.png" alt="Gráfico Burndown para planejamento de metas pessoais" data-id="784" data-full-url="https://guicarvalho.com.br/wp-content/uploads/2021/02/burdown-roadmap-dashboard-gui-carvalho.png" data-link="https://guicarvalho.com.br/burdown-roadmap-dashboard-gui-carvalho/" class="wp-image-784" srcset="https://guicarvalho.com.br/wp-content/uploads/2021/02/burdown-roadmap-dashboard-gui-carvalho.png 787w, https://guicarvalho.com.br/wp-content/uploads/2021/02/burdown-roadmap-dashboard-gui-carvalho-300x84.png 300w, https://guicarvalho.com.br/wp-content/uploads/2021/02/burdown-roadmap-dashboard-gui-carvalho-768x215.png 768w" sizes="(max-width: 787px) 100vw, 787px" /><figcaption class="blocks-gallery-item__caption">Exemplo de gráfico Burndown e Índice de Potencial de Atraso</figcaption></figure></li></ul></figure>
+
+
+
+<h3>Várias tarefas sendo executadas ao mesmo tempo</h3>
+
+
+
+<p>Um fato na vida é que, quanto mais tarefas fazemos ao mesmo tempo, menos foco temos e, consequentemente, menos produtivo somos.</p>
+
+
+
+<p>Por isso, parte da visibilidade que o painel de controle oferece é a quantia de tarefas que estão em andamento ao mesmo tempo. Sendo assim, existe um limite máximo (inicialmente configurado como 5) que, quando ultrapassado, uma mensagem de alerta é exibida no painel de controle.</p>
+
+
+
+<p>Sobre esse número, quanto mais próximo de 1, mais focado você estará e mais produtivo tenderá a ser.</p>
+
+
+
+<p>A quantidade de tarefas simultâneas ideal pode variar para cada um de nós. Por isso, é possível alterar o limite na aba <em>Parâmetros</em>.</p>
+
+
+
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="1024" height="277" src="https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1-1024x277.jpg" alt="Tarefas em andamento - Roadmap Dashboard" data-id="787" data-full-url="https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1.jpg" data-link="https://guicarvalho.com.br/tarefas-em-andamento-roadmap-dashboard-2/" class="wp-image-787" srcset="https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1-1024x277.jpg 1024w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1-300x81.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1-768x208.jpg 768w, https://guicarvalho.com.br/wp-content/uploads/2021/02/Tarefas-em-andamento-Roadmap-Dashboard-1.jpg 1115w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="blocks-gallery-item__caption">Exemplo de muitas tarefas em andamento</figcaption></figure></li></ul></figure>
+
+
+
+<h3>Tédio em acompanhar as próprias metas</h3>
+
+
+
+<p>Bom, confesso que minha mera lista de metas no Google Keep (similar a uma lista escrita em um papel) não me chamava muita atenção durante o ano. Até por que tenho inúmeras listas lá.</p>
+
+
+
+<p>Já a planilha, apesar de ter apenas um mês que estou utilizando-a (no momento em que escrevo este texto), percebi que tenho visitado-a com bastante frequência. Isso por que sinto necessidade de atualizá-la e também para ver cada pequeno avanço dos ponteiros, o que confesso que tem se tornado um pouco divertido, até.</p>
+
+
+
+<p>E são duas atitudes bem relevantes: <strong>acompanhar o plano de perto regularmente</strong> e <strong>valorizar cada pequeno passo dado para frente</strong> (também conhecidos como <em>Quick wins</em>).</p>
+
+
+
+<h2>Consigo usar em outros contextos?</h2>
+
+
+
+<p>Este modelo específico está configurado como sendo um controle de metas do ano, mas na verdade são apenas algumas simples técnicas de gestão de projetos que, neste caso, o projeto é a execução de metas pessoais e o prazo é o decorrer do ano de 2021.</p>
+
+
+
+<p>A verdade é que esta planilha pode ser usada para qualquer outro planejamento ou projeto que você sentir necessidade. Por exemplo: planejar uma mudança de residência, conseguir um novo emprego, fazer uma viagem mais elaborada, planejar a construção de uma casa, uma festa, o desenvolvimento de um software, etc. Basta alterar as fórmulas e parâmetros como quiser.</p>
+
+
+
+<p>Criei também uma aba &#8220;Ajuda&#8221; com instruções de uso dela. Seria importante você ler tudo lá antes de iniciar o uso, para que você possa operá-la da forma correta.</p>
+
+
+
+<h2>Agora é só acelerar </h2>
+
+
+
+<p>Espero que esta ferramenta possa te ajudar a cuidar melhor do seu tempo e alcançar seus objetivos com mais facilidade.</p>
+
+
+
+<p>E se chegou a usá-la, comenta aqui embaixo o que achou ou <a href="https://guicarvalho.com.br/contato/">me envie uma mensagem</a>. Todo <em>feedback</em> é bem importante e será muito bem vindo. </p>
+
+
+
+<p>Boa execução e bora pra cima!</p>
+
+
+
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="1024" height="682" src="https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching-1024x682.jpg" alt="Rocket Launching" data-id="774" data-full-url="https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching.jpg" data-link="https://guicarvalho.com.br/rocket-launching/" class="wp-image-774" srcset="https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching-1024x682.jpg 1024w, https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching-300x200.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching-768x512.jpg 768w, https://guicarvalho.com.br/wp-content/uploads/2021/02/rocket-launching.jpg 1280w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="blocks-gallery-item__caption">Foguete decolando (<em>fonte: <a href="https://pixabay.com/pt/photos/lan%C3%A7amento-de-foguete-foguete-67643/" target="_blank" rel="noreferrer noopener">Pixabay</a></em>)</figcaption></figure></li></ul></figure>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/gestao-de-tempo/um-turbo-para-metas-pessoais/">Um turbo para metas pessoais</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/gestao-de-tempo/um-turbo-para-metas-pessoais/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Quem é mineiro me entende</title>
+		<link>https://guicarvalho.com.br/br/homenagens/quem-e-mineiro-me-entende/</link>
+					<comments>https://guicarvalho.com.br/br/homenagens/quem-e-mineiro-me-entende/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 19 May 2019 22:37:48 +0000</pubDate>
+				<category><![CDATA[Casos de Sucesso]]></category>
+		<category><![CDATA[Homenagens]]></category>
+		<category><![CDATA[Idiomas]]></category>
+		<category><![CDATA[Presepadas]]></category>
+		<category><![CDATA[mg]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=700</guid>
+
+					<description><![CDATA[<p>A cultura Mineira é tão singular que possui um vocabulário próprio, que para nós mineiros é tão óbvio que chega ser até difícil de explicar.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/homenagens/quem-e-mineiro-me-entende/">Quem é mineiro me entende</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Certa vez, estava eu esperando meu vôo de Belo Horizonte para Joinville no aeroporto Tancredo Neves (Confins), e vi algumas placas expostas lá contendo explicações para alguns dos jargões mineiros mais populares.</p>
+
+
+
+<p>Por muitas vezes precisei parar para explicar alguns desses jargões e na maioria destas vezes confesso que tive dificuldades. Risos.</p>
+
+
+
+<p>Então, resolvi publicá-las aqui para tentar esclarecer um pouco do nosso vocabulário.</p>
+
+
+
+<p>Confere aí.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">garrado</span><i> –  adj.</i></p>
+
+
+
+<p>É quando o mineiro diz que vai. Aliás, é quando ele diz que vai com certeza, que não fará outra coisa na vida a não ser ir ao determinado lugar. Ex.: &#8220;Vai a festa hoje?&#8221; Resposta: &#8220;Tô garrado!&#8221;. É o contrário do &#8220;Vamo marcá&#8221;.</p>
+
+
+
+<p>Também utilizado para definir momentos em que o trânsito não anda ou quando você precisa ficar até mais tarde no trabalho.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">arreda</span><i> –  v.</i></p>
+
+
+
+<p>Exprime um desejo incontrolável de deslocar objetos ou pessoas para um ponto mais distante de quem diz. Quando acompanhada de &#8220;pra lá&#8221;, a expressão passa a ter caráter de urgência.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">ah neein</span><i> –  adj.</i></p>
+
+
+
+<p>Não. Nunca. Jamais. Só depois de morto. É uma expressão máxima da negação. Geralmente, vem acompanhada de uma testa franzida e sucedida por palavra de baixo calão.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">ali</span><i> –  adv.</i></p>
+
+
+
+<p>Palavra que mede qualquer distância. Por isso, é utilizada para indicar objetos próximos ou novas galáxias. Se um mineiro disser que &#8220;só vai ali e já volta&#8221;, não o espere para o jantar. Se ele disser &#8220;é logo ali&#8221;, prepare o solado.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">oncotô</span><i> –  interj.</i></p>
+
+
+
+<p>Representa desorientação. Por isso, é uma palavra usada quando o mineiro desconhece a própria localização. Se alguém de Minas Gerais fosse abduzido, a primeira coisa que falaria ao ET seria: &#8220;Oncotô?&#8221;. É a pangeia da frase &#8220;Onde é que eu estou?&#8221;.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">proncovô</span><i> –  interj.</i></p>
+
+
+
+<p>Normalmente é pronunciado logo após o &#8220;oncotô&#8221;, visto que para o mineiro quando desorientado é mais importante saber onde está para depois descobrir para onde é que ele precisa ir de fato. Ou seja: &#8220;Para onde é que eu vou?&#8221;</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">trem</span><i> –  e. m.</i></p>
+
+
+
+<p>Trem é isso, trem é aquilo, trem é tudo. É uma palavra que aparece quando as outras fogem da cabeça. Este trem não tem maquinista, não tem combustível, não tem vagão, mas puxa um monte de coisa. Você pergunta &#8220;Que trem é esse?&#8221; e todo mineiro sabe responder. Minas Gerais é legal por que tem um trem diferente dos outros estados.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">uai</span><i> –  interj.</i></p>
+
+
+
+<p>Antes de falar mamá ou papá, o mineiro aprende a falar &#8220;uai&#8221;. Por isso, essa palavra aparece em todas as conversas, até quando se fala sozinho. Uai é dúvida, alegria, tristeza, negação, afirmação e o que mais você imaginar. É tão completa que se auto explica: &#8220;uai é uai, uai&#8221;.</p>
+
+
+
+<p><br><span style="
+    font-size: 40px;
+">sô</span><i> –  sub.</i></p>
+
+
+
+<p>É a forma do mineiro colocar forte ênfase na frase, como por exemplo &#8220;Já te falei que não vou, sô!&#8221;. Também pode ser combinado com o &#8220;arreda&#8221;, aumentando ainda mais o caráter de urgência da expressão.</p>
+
+
+
+<br>
+
+
+
+<p>Fácil,  né? <img src="https://s.w.org/images/core/emoji/13.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+
+
+
+<p>Para finalizar, deixo para vocês uma foto da lua cheia vista pela ótica de um autêntico mineiro.</p>
+
+
+
+<figure class="wp-block-image"><img loading="lazy" width="720" height="574" src="https://guicarvalho.com.br/wp-content/uploads/2019/05/super-lua-pao-de-queijo.jpg" alt="Pão de queijo no lugar da lua em uma noite de luar" class="wp-image-735" srcset="https://guicarvalho.com.br/wp-content/uploads/2019/05/super-lua-pao-de-queijo.jpg 720w, https://guicarvalho.com.br/wp-content/uploads/2019/05/super-lua-pao-de-queijo-300x239.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" /><figcaption>Super Lua na lagoa da Universidade Federal de Viçosa &#8211; MG</figcaption></figure>
+
+
+
+<div class="wp-block-image size-full wp-image-726"><figure class="aligncenter"><img loading="lazy" width="800" height="488" src="https://guicarvalho.com.br/wp-content/uploads/2019/05/bandeira-minas-gerais.jpg" alt="Cortina com Bandeira de Minas Gerais" class="wp-image-726" srcset="https://guicarvalho.com.br/wp-content/uploads/2019/05/bandeira-minas-gerais.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2019/05/bandeira-minas-gerais-300x183.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2019/05/bandeira-minas-gerais-768x468.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /><figcaption>Cortina com bandeira de Minas Gerais situada no Museu da Inconfidência Mineira &#8211; Ouro Preto, MG</figcaption></figure></div>
+
+
+
+<p style="text-align:right; font-size:12px;"><em>Fonte da imagem de capa da Maria Fumaça que liga São João Del Rei à Tiradentes, MG: </em><a href="https://www.falandodeviagem.com.br/viewtopic.php?f=93&amp;t=16285" target="_blank" rel="noopener noreferrer"><em>https://www.falandodeviagem.com.br/</em></a></p>
+
+<p style="text-align:right; font-size:12px;"><em>Fonte da imagem da super lua por Alexandre Vidigal: </em><a href="https://www.facebook.com/901253809969622/photos/super-lua-do-dia-141116-vista-da-ufvcr%C3%A9ditos-alexandre-vidigal/1167052780056389/" target="_blank" rel="noopener noreferrer"><em>https://www.facebook.com/901253809969622/photos/super-lua</em></a></p>
+
+
+
+<p></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/homenagens/quem-e-mineiro-me-entende/">Quem é mineiro me entende</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/homenagens/quem-e-mineiro-me-entende/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Mas me conta, como vocês dois se conheceram?</title>
+		<link>https://guicarvalho.com.br/br/casos-de-sucesso/mas-me-conta-como-voces-dois-se-conheceram/</link>
+					<comments>https://guicarvalho.com.br/br/casos-de-sucesso/mas-me-conta-como-voces-dois-se-conheceram/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 25 Nov 2018 19:45:31 +0000</pubDate>
+				<category><![CDATA[Casos de Sucesso]]></category>
+		<category><![CDATA[Homenagens]]></category>
+		<category><![CDATA[Viva]]></category>
+		<category><![CDATA[Amor]]></category>
+		<category><![CDATA[Inhotim]]></category>
+		<category><![CDATA[Joice]]></category>
+		<category><![CDATA[Marrocos]]></category>
+		<category><![CDATA[Oktoberfest]]></category>
+		<category><![CDATA[Parque Malwee]]></category>
+		<category><![CDATA[Topo do Mundo]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=656</guid>
+
+					<description><![CDATA[<p>Caso você tenha curiosidade mas não tenha tanto tempo disponível para ouvir a história inteira, aqui está o resumo dela. Mas se quiser, podemos tomar uma cerveja e eu conta-la novamente sem problemas, pois essa é uma das minhas histórias preferidas. :)</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/casos-de-sucesso/mas-me-conta-como-voces-dois-se-conheceram/">Mas me conta, como vocês dois se conheceram?</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Geralmente a minha resposta imediata é: Quanto tempo você tem para me ouvir? Risos.</p>
+<p><img loading="lazy" class="size-full wp-image-690 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/morocco-map.jpg" alt="Mapa Marrocos" width="858" height="456" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/morocco-map.jpg 858w, https://guicarvalho.com.br/wp-content/uploads/2018/11/morocco-map-300x159.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/morocco-map-768x408.jpg 768w" sizes="(max-width: 858px) 100vw, 858px" /></p>
+<h2>O primeiro contato na África</h2>
+<p>Em meados de agosto de 2015, estava eu no meio de meu intercâmbio na Irlanda, Dublin, trabalhando bastante, estudando inglês, bem tranquilo. Até que um grande amigo, o Marcelo Roma (cidadão ao meu lado na foto abaixo de túnica), me faz aquele convite que não dá para ser ignorado:</p>
+<p>&#8212; Bora passar uma semana no Marrocos?</p>
+<p>Como recusar um convite desse? Não dá, né. Tive alguns problemas para conseguir a semana de folga no trabalho, mas por fim deu tudo certo. Fechamos com o Barak, que foi nosso guia turístico marroquino, e compramos as passagens. Então: Bora pro Marrocos!</p>
+<p>No início de Novembro de 2015 partimos então de Dublin com destino ao aeroporto internacional de Marraquexe para, até hoje, a melhor viagem da minha vida.</p>
+<p>Fomos em um grupo de aproximadamente 20 pessoas onde existiam pequenos “grupinhos”. Nem sei como essa galera toda se juntou.</p>
+<p>Lá fizemos uma roadtrip bem grande, Indo de Marraquexe a Merzouga, que é uma cidade marroquina próxima à fronteira com Argélia. Fomos lá em busca do Deserto do Saara, onde era nosso objetivo maior na viagem: dormir acampando por uma noite no meio do deserto.</p>
+<p><img loading="lazy" class="size-full wp-image-661 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Marcelo-Roma-em-Deserto-Sahara.jpg" alt="Gui e Marcelo Roma em Deserto Sahara" width="800" height="600" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Marcelo-Roma-em-Deserto-Sahara.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Marcelo-Roma-em-Deserto-Sahara-300x225.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Marcelo-Roma-em-Deserto-Sahara-768x576.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" class="aligncenter size-full wp-image-663" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Camelo-Deserto.jpg" alt="" width="800" height="600" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Camelo-Deserto.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Camelo-Deserto-300x225.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Camelo-Deserto-768x576.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" class="size-full wp-image-662 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Deserto-Saahra.jpg" alt="Gui Deserto Saahra" width="800" height="600" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Deserto-Saahra.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Deserto-Saahra-300x225.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Deserto-Saahra-768x576.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>Eis que no meio da viagem existia uma loira linda chamada Joice que só andava com seu grupinho de mais dois rapazes e uma moça. Como disse anteriormente, até hoje não sei como eles foram parar nessa viagem também.</p>
+<p>Quando os vi sem saber do contexto imaginei serem dois casais, pois eles não se desgrudaram. Logo, apesar de eu estar solteiro na época nem cogitei alguma hipótese de ficar com ela.</p>
+<p><img loading="lazy" class="size-full wp-image-664 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Jeep-Deserto.jpg" alt="Gui e Joice em Jeep no Deserto do Saara" width="800" height="600" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Jeep-Deserto.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Jeep-Deserto-300x225.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Jeep-Deserto-768x576.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>Acho que ela até já gostou de mim desde o início ou no mínimo nossas semelhanças estavam já se destacando.</p>
+<p><img loading="lazy" class="size-full wp-image-666 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Sandboard.jpg" alt="Gui Sandboard" width="800" height="450" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Sandboard.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Sandboard-300x169.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-Sandboard-768x432.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" class="size-full wp-image-667 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Sandboard.jpg" alt="Joice Sandboard" width="800" height="450" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Sandboard.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Sandboard-300x169.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Sandboard-768x432.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>Na foto abaixo sou eu, Joice, o Barak, o Renato e o Marcelo.</p>
+<p><img loading="lazy" class="size-full wp-image-659 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Joice-em-Marrocos.jpg" alt="Gui e Joice em Marrocos" width="800" height="382" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Joice-em-Marrocos.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Joice-em-Marrocos-300x143.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-e-Joice-em-Marrocos-768x367.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>O fato é que nos conhecemos lá mas apenas sabíamos um o nome do outro e, por sorte, começamos a nos seguir no Instagram depois da viagem. Sorte mesmo. Risos.</p>
+<p>Logo então, a viagem terminou e eu nunca mais a vi, mesmo tendo nós dois morado na mesma cidade por um ano, que foi Dublin. Por sinal, descobrimos que costumávamos a frequentar os mesmos lugares e tínhamos o mesmo pub preferido: The Porter House! No entanto, eu sempre ia na sexta feira e ela não podia ir na sexta por causa de seu trabalho em outro pub.</p>
+<p><img loading="lazy" class="size-full wp-image-683 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/porterhousetemplebarentrance.jpg" alt="The Porter House Dublin" width="800" height="533" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/porterhousetemplebarentrance.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/porterhousetemplebarentrance-300x200.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/porterhousetemplebarentrance-768x512.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p style="text-align: center;"><em>The Porter House, Dublin, Irlanda</em></p>
+<p>Passadas nossas histórias irlandesas, voltamos ao Brasil, eu em fevereiro de 2016 e ela em outubro do mesmo ano, ela em Jaraguá do Sul, Santa Catarina, e eu em Belo Horizonte, Minas Gerais. Apenas 1300Km de distância, tocando nossas vidas individualmente, tranquilos, sem nem sequer lembrar um da existência do outro.</p>
+<p>Mas para quem acredita na <a href="https://pt.wikipedia.org/wiki/Teoria_do_caos" target="_blank" rel="noopener">Teoria do Caos</a>, um simples &#8220;follow&#8221; no Instagram pode causar um relacionamento fantástico.</p>
+<h2>O segundo contato dois anos depois</h2>
+<p>Em Agosto de 2017 ela postou uma <a href="https://www.instagram.com/p/BXoxPedhRkF" target="_blank" rel="noopener">foto em seu Instagram</a> que foi o gatilho perfeito.</p>
+<p>É uma foto com o Renato (Mineiro) e o Léo, que coincidentemente foram os dois rapazes que, junto com a Débora, fizeram parte do pequeno grupo em que ela se encontrava no Marrocos e que eu pensava que na época ela namorava um deles.</p>
+<p>Daí, inocentemente (juro) comentei na foto que tive saudades deles três no Marrocos. Em seguida ela comentou de volta algo bem positivo mas apagou o que comentou. Eu estava com o celular na mão, vi rapidamente e aquilo me chamou a atenção. Se abrirem a <a href="https://www.instagram.com/p/BXoxPedhRkF" target="_blank" rel="noopener">foto</a>, irão ver os comentários.</p>
+<p>Em sequência ela fez outro comentário, eu respondi, e ficou assim. Claro que dei aquela conferida em suas fotos do Instagram e me lembrei do tanto que ela é bonita. Não me aguentei, puxei aquele papo no privado pelo Instagram mesmo e começamos a conversar.</p>
+<p>O papo dela era tão agradável que não dava vontade de parar de conversar. Sempre positiva, meiga, alegre, madura. Começamos a conversar um dia, depois outro, e outro, etc. Às vezes o dia passava devagar de vontade de chegar a noite para bater papo com ela. E ficávamos tristes por ser uma terça feira 2h da manhã pois precisávamos parar de conversar para dormir, mesmo com a conversa estando tão boa.</p>
+<p>Até que ela me manda uma foto dela de bom dia pela primeira vez. Eu simplesmente perdia a noção do tempo olhando para as fotos dela de tão linda.</p>
+<p><img loading="lazy" class="aligncenter size-full wp-image-668" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Prints.jpg" alt="" width="800" height="701" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Prints.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Prints-300x263.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Joice-Prints-768x673.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>Eu comecei a ficar extremamente interessado nela, mesmo sabendo que estávamos tão distantes. Inclusive preferi nem comentar com ninguém a respeito com receio de ser desencorajado por outrem.</p>
+<p>Uma coisa que tenho aprendido na vida é respeitar a minha própria intuição, e nesse caso minha intuição gritava para eu “apostar” nesse relacionamento doido, e assim eu fiz.</p>
+<p>Começamos a nos mandar áudio, fazer ligações e até vídeo chamadas para bater papo e nos ver, isso por uns três meses.</p>
+<p>Até que em um certo momento, quando eu já sabia que estava muito interessado nela, fiquei com receio de ela querer apenas minha amizade. Eu já estava bem “alto” de expectativa nesse momento, e esse “tombo” iria me machucar bastante.</p>
+<p>Por isso, um dia disse a ela que precisávamos nos encontrar e ela rapidamente respondeu concordando comigo. Logo na sequência já comecei a planejar como, onde e quando iríamos nos encontrar, e fechamos um plano.</p>
+<p>Casa do Kelvin, Blumenau, Santa Catarina, 7 de Outubro de 2017, Oktoberfest.</p>
+<p>O Kelvin nessa época era apenas um amigo da Ana Flávia que mora em Blumenau. Fomos todos para a casa dele sem nem conhecê-lo, e por fim acabou virando um grande amigo.</p>
+<p>Marcamos, nos despedimos e fomos dormir.</p>
+<h2>Pirar sozinho pra quê?</h2>
+<p>A minha felicidade era bem grande, mas ela durou pouco mais de um dia, até minha mente dar um “estalo”.</p>
+<p>Pensei comigo: o que me garante que ela quer o mesmo que eu? E se eu viajar a Blumenau, chegar lá, tentar um beijo nela e ouvir um “Acho que você está confundindo as coisas, somos apenas amigos”?</p>
+<p>Como isso não saía da minha cabeça e eu estava muito longe, não tive outra escolha a não ser perguntar isso diretamente a ela. Melhor né?</p>
+<p>Mandei a ela um áudio de 1min e pouco, abrindo o coração, falando abertamente que eu estava gostando muito de conversar com ela, que ela é uma mulher maravilhosa e eu queria muito ficar com ela.</p>
+<p>A única coisa que lembro é dela online no Whatsapp, a bolinha do áudio ficar azul (indicando que ela havia começado a ouvir o áudio) e meu coração acelerado. Daí em diante não faço ideia de quanto tempo passou. Acho que foram alguns poucos segundos mas a sensação que tive é que foram horas.</p>
+<p>Até que, ela começa a gravar um áudio e comecei a me preparar para aquela cortada clássica, aquele “toco” bem dado, mas esperava que seria algo educado ao menos. Risos.</p>
+<p>Até que no áudio ela respondeu com o sorriso mais gostoso que ela estava pensando exatamente a mesma coisa, querendo ficar comigo e morrendo de medo de eu querer só amizade. Por fim ela disse que eu poderia ficar tranquilo que estávamos na mesma página. Amém.</p>
+<p>Daí pra frente foi só alegria. Confesso que não conseguia contê-la dentro de mim, eu estava muito feliz.</p>
+<h2>O primeiro encontro na casa do Kelvin</h2>
+<p>Comprei as passagens, combinei com a Ana Flávia, minha amiga de Curitiba, e quando deu a data fui para casa dela e de lá esticamos de carro até Blumenau.</p>
+<p>Enfim, depois de bastante tempo, encontrei a Joice e foi fantástico. Estávamos meio tímidos um com outro mas ao mesmo tempo super felizes e empolgados de estarmos nos encontrando.</p>
+<p>Até que no meio da cozinha da casa do Kelvin surge aquele primeiro beijo meio sem jeito e ao mesmo tempo doce, bem doce.</p>
+<p>Isso que eu e ela mal sabíamos quem era o Kelvin.</p>
+<p>Fomos à Oktoberfest, bebemos pra ca&amp;*%ho e nos divertimos bastante. Sempre tive vontade de conhecer a festa e não teria uma oportunidade melhor.</p>
+<p><img loading="lazy" class="size-full wp-image-670 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest.jpg" alt="Oktoberfest 2017" width="838" height="556" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest.jpg 838w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-300x199.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-768x510.jpg 768w" sizes="(max-width: 838px) 100vw, 838px" /></p>
+<p>O melhor de tudo foi a coragem dela de sair de sua cidade para encontrar um cara que ela conheceu a dois anos atrás numa viagem para o Marrocos e conversou na internet por 3 meses. Além disso, ela foi ainda sem conhecer ninguém da turma que fomos.</p>
+<p><img loading="lazy" class="size-full wp-image-687 aligncenter" style="text-align: center;" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-2017.jpg" alt="Oktoberfest 2017" width="640" height="640" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-2017.jpg 640w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-2017-150x150.jpg 150w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Oktoberfest-2017-300x300.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p>Após a Oktoberfest, voltei para casa da Ana em Curitiba pois eu estava em uma semana sabática, até que a Joice me convida para ir visita-la em Jaraguá no feriado de 12 de Outubro. Fui para lá e foi ótimo. Ficamos juntos, conversamos muito e nos divertimos bastante. Lá inclusive ela já me apresentou para alguns amigos.</p>
+<p><img loading="lazy" class="size-full wp-image-695 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Passeio-Jaragua-do-Sul.jpg" alt="Passeio em Jaraguá do Sul" width="843" height="558" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Passeio-Jaragua-do-Sul.jpg 843w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Passeio-Jaragua-do-Sul-300x199.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Passeio-Jaragua-do-Sul-768x508.jpg 768w" sizes="(max-width: 843px) 100vw, 843px" /></p>
+<p><img loading="lazy" class="size-full wp-image-672 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Encontros-Joice.jpg" alt="Encontros Joice" width="839" height="562" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Encontros-Joice.jpg 839w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Encontros-Joice-300x201.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Encontros-Joice-768x514.jpg 768w" sizes="(max-width: 839px) 100vw, 839px" /></p>
+<h2>Namoro no segundo encontro?</h2>
+<p>Depois que voltei para Belo Horizonte e quando voltamos a conversar, a primeira coisa que nos perguntamos foi quando iríamos nos ver novamente.</p>
+<p>Resolvemos que seria no final de semana do dia 25 de Novembro de 2017, em Belo Horizonte, e assim ela fez.</p>
+<p>Em BH levei-a ao Inhotim, museu de arte moderna e passamos uma ótima tarde lá.</p>
+<p><img loading="lazy" class="size-full wp-image-676 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Inhotim.jpg" alt="Gui e Joice em Inhotim" width="840" height="556" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Inhotim.jpg 840w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Inhotim-300x199.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Inhotim-768x508.jpg 768w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+<p>Eu já estava decidido que iria pedi-la em namoro, mas não conseguia encontrar um momento apropriado. Até que os funcionários do Inhotim informaram que o museu estava fechando e precisávamos caminhar para a saída, pois o Inhotim é gigantesco. E eu sem saber o que ia fazer.</p>
+<p>Não ia pedir ela em namoro na saída de um Museu, né? Então tive a brilhante ideia de irmos ver o pôr do sol do Topo do Mundo, que é um restaurante situado ao lado de uma rampa de vôo livre nos arredores de Belo Horizonte, pois paisagem lá é maravilhosa.</p>
+<p>E assim eu fiz. Peguei aquele Fiat Uno alugado da Localiza e toquei reto pra lá, torcendo muito para dar tempo de pegar o pôr do sol, pois a tarde já estava no fim.</p>
+<p>E deu certo.</p>
+<p>Foi fantástico o pôr do sol e ali mesmo começamos a namorar, no Topo do Mundo em Belo Horizonte, dia 25 de Novembro de 2017, aproximadamente às 19:07h. S2</p>
+<p><img loading="lazy" class="size-full wp-image-677 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Topo-do-Mundo-BH.jpg" alt="Topo do Mundo BH" width="800" height="1067" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Topo-do-Mundo-BH.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Topo-do-Mundo-BH-225x300.jpg 225w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Topo-do-Mundo-BH-768x1024.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p style="text-align: center;"><em>Topo do Mundo, Belo Horizonte, MG</em></p>
+<p>Apesar de eu ter pensado que seria uma surpresa, a danada me fala que já estava esperando por isso. Risos. Acho que sou bem previsível, né? A parte boa é que ela nem relutou em aceitar.</p>
+<p>Eis que começamos a namorar e decidimos continuar morando cada um no seu canto, eu em Belo Horizonte, MG, e ela em Jaraguá do Sul, SC.</p>
+<h2>Morar junto no quinto encontro, é isso mesmo?</h2>
+<p>Até que, em fevereiro de 2018, recebo uma mensagem em meu LinkedIn de uma recrutadora da Conta Azul, me convidando para um bate papo.</p>
+<p>O curioso é que eu não apliquei pra essa vaga assim como não apliquei para vaga nenhuma fora de Belo Horizonte pois, como disse anteriormente, no momento não tinha intenção alguma de sair da capital do meu estado natal.</p>
+<p>Mas enfim, conversei com a recrutadora e ela me convidou para o processo seletivo da empresa, que fica situada em Joinville (50km de Jaraguá do Sul). Pensei: por que não, né? Risos.</p>
+<p>O processo correu super bem e na terça feira de carnaval me fizeram uma boa proposta. Sim, eles trabalham no carnaval pois não existe carnaval em Joinville. Estranho, né?</p>
+<p>Daí então, larguei meu emprego em Belo Horizonte, saí da república em que eu morava, com pesar inclusive pois era fantástico dividir teto com meus amigos Rodolfo e Gustavo Lelis, e fui parar em Joinville.</p>
+<p><img loading="lazy" class="size-full wp-image-673" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-ContaAzul.jpg" alt="Gui ContaAzul" width="800" height="814" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-ContaAzul.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-ContaAzul-295x300.jpg 295w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Gui-ContaAzul-768x781.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p>A coincidência foi tão grande que em dezembro de 2017 Joice tinha começado a trabalhar também em Joinville. Daí, já pensamos logo de cara: por que não juntar os panos? Risos.</p>
+<p>E assim fizemos.</p>
+<h2>E no que deu isso?</h2>
+<p>Hoje fazemos um ano de namoro e já estamos morando juntos a sete meses.</p>
+<p>Honestamente, não tenho do que reclamar, mas só a agradecer, pois o destino foi muito generoso conosco.</p>
+<p>Ela cuida de mim, me alegra, me cobra, me acorda para ir a academia com ela (quase) todos os dias às 5:40h da manhã, bate um bom papo, me ensina finanças, troca livros comigo, compra minhas ideias doidas de minimalismo e simplicidade, não se incomoda de eu ter um aparelho de som do tamanho de uma geladeira ou uma bateria dentro de casa, entre várias outras inúmeras coisas boas que ela me traz.</p>
+<p>Joice, meu amor, meus parabéns para nosso relacionamento. Te amo muito mais do que tu imagina. <img src="https://s.w.org/images/core/emoji/13.0.1/72x72/1f609.png" alt="😉" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+<p>Tenho certeza que esse é só o começo de uma linda história que terá muitas e muitas páginas.</p>
+<p>E sobre essa história escrita aqui, acreditem se quiser mas eu resumi bastante ainda. Risos.</p>
+<p><img loading="lazy" class="size-full wp-image-675" src="https://guicarvalho.com.br/wp-content/uploads/2018/11/Home-sweet-home.jpg" alt="Home sweet home" width="800" height="1067" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/11/Home-sweet-home.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Home-sweet-home-225x300.jpg 225w, https://guicarvalho.com.br/wp-content/uploads/2018/11/Home-sweet-home-768x1024.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p style="text-align: center;"><em>Home Sweet Home</em></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/casos-de-sucesso/mas-me-conta-como-voces-dois-se-conheceram/">Mas me conta, como vocês dois se conheceram?</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/casos-de-sucesso/mas-me-conta-como-voces-dois-se-conheceram/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Psicólogo é só para doidos</title>
+		<link>https://guicarvalho.com.br/br/viva/psicologo-e-so-para-doidos/</link>
+					<comments>https://guicarvalho.com.br/br/viva/psicologo-e-so-para-doidos/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 21 Oct 2018 11:00:19 +0000</pubDate>
+				<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Viva]]></category>
+		<category><![CDATA[Coragem]]></category>
+		<category><![CDATA[Felicidade]]></category>
+		<category><![CDATA[Psicologia]]></category>
+		<category><![CDATA[Saúde]]></category>
+		<category><![CDATA[Terapia]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=558</guid>
+
+					<description><![CDATA[<p>Uma forma diferente de pensar sobre tratamentos psicológicos baseado em experiência própria. E se isso é só para doidos, talvez eu seja doido mesmo.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/viva/psicologo-e-so-para-doidos/">Psicólogo é só para doidos</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>Psiquiatra então, é só para maluco mesmo</h2>
+<p>Já pensou o que as pessoas vão pensar se descobrissem que você foi se consultar com um psicólogo? Provavelmente que você não tá batendo bem das ideias, né? &#8220;Risos&#8221;.</p>
+<p>Imagina o que pensariam se ficassem sabendo que você foi a um psiquiatra?</p>
+<hr />
+<p>Bom, é assim que muitas pessoas ainda pensam a respeito de tratamentos psicológicos e psiquiátrico e, o que elas não sabem é que possivelmente elas poderiam ser muito beneficiadas com esse tipo de terapia e tratamento.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-621" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/heart-and-mind-balance.jpg" alt="Equilíbrio corpo e mente" width="800" height="312" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/heart-and-mind-balance.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/10/heart-and-mind-balance-300x117.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/heart-and-mind-balance-768x300.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>O corpo e a mente merecem equilíbrio</h2>
+<p><strong>Equilíbrio</strong> é a palavra.</p>
+<p>É notável que hoje existe um grande cuidado com o corpo. A medicina avançou muito nas últimas décadas e, se alguém sente febre, dor de garganta, tontura, dores abdominais, nos membros, etc., faz o quê? Procura um médico, para cuidar da saúde do corpo, o que na minha opinião é ótimo. Acho essencial que tenhamos cuidado com a saúde física.</p>
+<p>Por falar nisso, penso ser de suma importância também termos um bom plano de saúde, pois nunca se sabe quando iremos precisar dele.</p>
+<p>Mas continuando, alguns gostam (também) de exercícios físicos, esportes, gostam de manter a boa forma, o que é fantástico. É um caminho que sem dúvida alguma todos nós devemos seguir.</p>
+<p>Mas a questão é, e a cabeça? E a saúde psicológica? Será que ela está recebendo o mesmo cuidado que o corpo?</p>
+<p>De que adianta ter um corpo forte e vigoroso se a mente não estiver forte e saudável também?</p>
+<p>&#8220;A mas eu nem tenho um corpo forte e vigoroso.&#8221;</p>
+<p>Então segura essa. É muito mais fácil cuidar do corpo (seja com atividades físicas do dia a dia ou até mesmo enfrentando alguma dificuldade de saúde corporal) quando a mente está forte e saudável.</p>
+<p>Isso simplesmente por que&#8230; <em>#waitForIt</em></p>
+<blockquote><p><strong>Nossa mente controla nosso corpo.</strong></p></blockquote>
+<p>Uau! Que revelação. Confesse que jamais descobriria isso se não tivesse lido até aqui. Risos.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-624" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/anxiety.jpg" alt="Ansiedade" width="800" height="450" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/anxiety.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/10/anxiety-300x169.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/anxiety-768x432.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>Ansiedade: o mal do século</h2>
+<p>Ansiedade é algo que já me incomodou bastante. Hoje, depois do apoio dos profissionais citados acima e de bastante dedicação para estudar o assunto, eu a considero sob controle. Ao menos por enquanto.</p>
+<p>O curioso é que, em torno de 80% das pessoas em que convivo já me relataram algum problema próprio com o excesso de ansiedade. Inclusive, como eu convivo comigo mesmo, me enquadro dentro dos 80%, né. Risos.</p>
+<p>Nossa sociedade propicia bastante isso. <a href="https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/" target="_blank" rel="noopener">Em uma outra postagem</a>, opinei um pouco a respeito do que penso sobre excesso de hipóteses que geramos em nosso dia a dia que acabam sendo tratadas como verdades sem sequer confirmarmos suas veracidades. Isso pode ser um dos motivos da mente ficar tão acelerada e agitada a ponto de nos incomodar um bocado.</p>
+<p>Esses dias <a href="https://www.skoob.com.br/investimentos-inteligentes-190ed278.html" target="_blank" rel="noopener">li em um livro</a> que somos a geração do &#8220;querer realizar fora de hora&#8221;, ou seja, não esperamos o momento certo para ter o que queremos e consequentemente pagamos (muito) mais caro pela vontade antecipada.</p>
+<p>Como se não fosse o bastante, basta um pouquinho de baixa na auto estima somada com alguns tropeços na vida e um dia ruim. Liga a TV e se depara com aquela novela onde ter 28 empregados apenas para cuidar do lar de uma família é normal. Daí vem aquela ociosidade em frente ao Facebook e Instagram vendo todas as pessoas super felizes, ricas, bonitas, se divertindo, viajando, bebendo, dançando, etc. E com isso, a conclusão (talvez até inconscientemente) se torna muito óbvia: &#8220;eu sou a única pessoa que tem problemas e por isso sou um fracasso&#8221;.</p>
+<p>E com isso fica a sensação de que a vida de todas as outras pessoas está andando com fluidez, felicidade e serenidade, e apenas a sua estar empacada.</p>
+<p>Sem contar quando resolvemos nos comparar com outras pessoas. Aí fodeu.</p>
+<p>Tudo isso acima é balela, e das grandes. Falo isso por experiência própria, pois já estive em cada situação descrita acima.</p>
+<p>É impossível ver uma foto de uma pessoa feliz e saber qual as dificuldades que ela passou pra chegar ali, ou as que ainda está enfrentando. É impossível ver uma mulher ou um homem em um carro super caro e ter certeza que a vida dela ou dele é realmente maravilhosa e cheio e de riqueza ou se o que na verdade ela ou ele fez foi se endividar muito para gozar de um luxo que mal pode bancar.</p>
+<p>Comparar uma pessoa com a outra é como comparar maçã com um martelo: não tem nada a ver. Cada pessoa possui seu próprio ritmo, suas próprias habilidades, qualidades, defeitos, sonhos, etc.</p>
+<p>Todas as pessoas nesse mundo tem dias difíceis. Umas mais, outras menos, mas todos temos dias difíceis, e provavelmente esses dias não serão expostos em uma rede social sequer.</p>
+<p>Nós não sabemos a cruz que cada um carrega. Por isso, tento não me comparar com ninguém e apenas ser gentil com quem cruza o meu caminho.</p>
+<p>E sobre a ansiedade, não necessariamente ela é algo ruim.</p>
+<p>Quem não gosta daquela ansiedade para chegar logo o dia de rever o namorado(a) depois de um mês distante? Ou aquela vontade de chegar o dia daquela viagem tão sonhada, rever a família, formatura de faculdade. E aquele friozinho na barriga antes do seu próprio casamento, entrevista de emprego, conhecer o pai da namorada, etc.?</p>
+<p>Não acredito que esses exemplos citados sejam problemas, desde que, como tudo na vida, a ansiedade não exista em excesso. Até por que, acho que a vida ia ficar bem chata sem as emoções de situações como as citadas acima.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-626" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/phone-adiction.jpg" alt="Vício em mídia social" width="800" height="500" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/phone-adiction.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/10/phone-adiction-300x188.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/phone-adiction-768x480.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>O Preço da Mídia Gratuita</h2>
+<p>Quando eu estava escrevendo essa postagem, esta seção começou a ficar tão extensa que resolvi fazer <a href="https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/" target="_blank" rel="noopener">outra postagem exclusiva para o tema</a>. Por isso, deixo aqui a dica para essa leitura que é totalmente relacionada a esse contexto.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-629" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/Psicologo-ou-Psiquiquiatra-2.png" alt="Psicólogo ou Psiquiatra" width="800" height="240" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/Psicologo-ou-Psiquiquiatra-2.png 800w, https://guicarvalho.com.br/wp-content/uploads/2018/10/Psicologo-ou-Psiquiquiatra-2-300x90.png 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/Psicologo-ou-Psiquiquiatra-2-768x230.png 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>Psicólogo x Psiquiatra</h2>
+<h3>Qual dos dois devo procurar?</h3>
+<p>Bom, não sou especialista do assunto mas sim apenas alguém que já usufruiu do atendimento desses profissionais. Por isso, no meu entendimento o psiquiatra é um médico que se especializou em psiquiatria, ou seja, entende muito bem como seu corpo funciona e pode te receitar remédios para cuidar de problemas que seu corpo venha a ter em consequência de dificuldades psicológicas.</p>
+<p>Já o psicólogo é um profissional de psicologia e é focado em estudar e entender a complexa mente humana. Eles não são médicos quando apenas psicólogos, por isso não podem receitar remédios.</p>
+<h3>Ok, mas na prática o que isso quer dizer?</h3>
+<p>Psicólogo ou psicologa é aquele profissional que você visitará semanalmente para compartilhar seus pensamentos e ele ou ela te ajudará a compreender e enfrentar seus próprios medos, anseios e quaisquer outras dificuldades que venha a ter relacionado a pensamentos e sentimentos. Além disso, eles podem te ajudar muito a entender e interpretar suas próprias emoções.</p>
+<p>Já o psiquiatra deve entrar quando a sua dificuldade psicológica chega num nível de afetar o funcionamento do seu corpo e/ou começar a comprometer atividades rotineiras de seu cotidiano. Exemplo se afetar seu sono, batimentos cardíacos acelerados, medo em excesso, desânimo excessivo, vontade somente de ficar em casa sem fazer nada, sudorese constante, entre vários outros sintomas.</p>
+<p>Nesses casos, normalmente o profissional de psiquiatria receita algum remédio (no meu caso foram repositores de serotonina mesmo) para reequilibrar o metabolismo corporal e a pessoa voltar a ter forças para enfrentar as dificuldades que está tendo na vida.</p>
+<p>É importante entender a ajuda desses profissionais como um apoio. Apesar de grande, em minha opinião ainda não deixa de ser um apoio, pois quem resolve nossas dificuldades psicológicas somos nós mesmos, e não eles.</p>
+<p>Por isso, é essencial que o primeiro passo seja entender dentro de si a necessidade de uma terapia e o quanto isso pode te ajudar a ter uma vida mais leve, mais serena. Na mesma linha de pensamento, o segundo passo deve ser ir de mente aberta, para falar bastante, ouvir com muita atenção e refletir tudo depois.</p>
+<p>Sobre a resposta da pergunta acima (<em>Qual dos dois devo procurar?</em>) é:</p>
+<blockquote><p><strong>Depende.</strong></p></blockquote>
+<p>Eles são profissionais que atuam de forma diferentes e muitas vezes complementares. Então, pode ir em qualquer um deles que, se necessário, você será encaminhado para o outro também.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-632" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/raining-day-little-bird-flat.jpg" alt="Dia Chuvoso para Pequeno Pássaro" width="800" height="399" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/raining-day-little-bird-flat.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2018/10/raining-day-little-bird-flat-300x150.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/raining-day-little-bird-flat-768x383.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>O Perigo Silencioso</h2>
+<p>Por esse ser muitas vezes um assunto negligenciado, ignorado, o problema pode acabar tomando uma proporção que não gostaríamos.</p>
+<p>Um avanço em uma crise de ansiedade, síndrome do pânico, stress elevado, entre outros transtornos sem acompanhamento de um profissional pode vir a se tornar uma depressão, que é considerado o outro mal do século.</p>
+<p>Em 2017 a <a href="https://nacoesunidas.org/" target="_blank" rel="noopener">ONU Brasil</a> publicou uma nota que, de acordo com um <a href="https://nacoesunidas.org/depressao-afeta-mais-de-300-milhoes-de-pessoas-e-e-doenca-que-mais-incapacita-pacientes-diz-oms/" target="_blank" rel="noopener">artigo</a> da <a href="https://nacoesunidas.org/agencia/opasoms/" target="_blank" rel="noopener">Organização Mundial da Saúde (OMS)</a> mais de 300 milhões de pessoas que sofrem com a doença no mundo e que ela já assumiu o posto da maior razão de problemas de saúde e incapacidade no planeta.</p>
+<blockquote class="wp-embedded-content" data-secret="i8IGYhJxTa"><p><a href="https://nacoesunidas.org/depressao-afeta-mais-de-300-milhoes-de-pessoas-e-e-doenca-que-mais-incapacita-pacientes-diz-oms/">Depressão afeta mais de 300 milhões de pessoas e é doença que mais incapacita pacientes, diz OMS</a></p></blockquote>
+<p><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" src="https://nacoesunidas.org/depressao-afeta-mais-de-300-milhoes-de-pessoas-e-e-doenca-que-mais-incapacita-pacientes-diz-oms/embed/#?secret=i8IGYhJxTa" data-secret="i8IGYhJxTa" width="600" height="338" title="&#8220;Depressão afeta mais de 300 milhões de pessoas e é doença que mais incapacita pacientes, diz OMS&#8221; &#8212; ONU Brasil" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe></p>
+<p>Sem delongas por aqui, mas acreditem: ninguém gostaria de chegar a sentir algo nesse nível.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-633 alignnone" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/dor-do-crescimento.jpg" alt="Dor do crescimento" width="540" height="405" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/dor-do-crescimento.jpg 540w, https://guicarvalho.com.br/wp-content/uploads/2018/10/dor-do-crescimento-300x225.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></p>
+<h2>Dor do Crescimento</h2>
+<p>Crescer dói.</p>
+<p>Você conseguiria entrar no desconforto de se abrir para uma pessoa estranha a respeito daquela situação traumática, cuja qual você não gosta nem de lembrar ou falar, para refletir sobre essa situação que ainda te incomoda tanto hoje?</p>
+<p>O ponto é que, provavelmente isso vai ser bem desconfortável, vai doer, principalmente se tivermos que ouvir verdades que não gostaríamos de ouvir.</p>
+<p>Mas é aí que está o pulo do gato. É importante criarmos coragem de encarar nossos medos, nossas frustrações, nossos anseios e nossos traumas. Somente assim é possível entendermos que na verdade, não só podemos lidar com eles mas que somos muito maior do que eles.</p>
+<p>E uma vez que percebemos isso, é como se tirássemos um elefante das costas.</p>
+<p>Já fiz terapia psicológica várias vezes e quase todas as vezes esses profissionais me ajudaram muito a levantar de tombos da vida, desde pequenos até tombos enormes, que me deixaram completamente desnorteado.</p>
+<p>Uma das vezes, um psicólogo me disse algo que a princípio fiquei meio receoso, com meu jeito mineiro e desconfiado de ser. Pensei inclusive se ele não estaria falando aquilo apenas pensando em aumentar seu número de pacientes, mas não foi o caso. Foi apenas um preconceito tolo meu, e o que ele me disse hoje me faz total sentido.</p>
+<blockquote><p>&#8220;As pessoas normalmente deixam para procurar por psicólogos quando estão muito mal, quase no fundo do poço. Não que seja ruim nos procurar, mas se tivessem vindo antes, quando o problema era pequeno, o tratamento seria muito mais leve, rápido e simples.&#8221;</p></blockquote>
+<p>E inclusive mais barato. É como se você sofresse um acidente de carro, estivesse com dores no corpo mas ignorasse as dores e fosse pra casa esperando ficar com dores maiores. Até que as dores se tornassem insuportáveis para daí então você procurar uma atenção médica.</p>
+<p>Será que isso faz algum sentido?</p>
+<p>E será que o que as outras pessoas pensam sobre eu ou você procurar o equilíbrio entre nosso próprio corpo e mente é tão importante assim?</p>
+<p>Hoje tenho certeza de que todos nós podemos ser muito mais fortes emocionalmente e muito mais evoluídos como pessoa, como seres humanos. E um ótimo caminho é contarmos com o apoio desses profissionais que dedicam a vida inteira a estudar somente esse assunto.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-637" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/take-action.jpg" alt="Tome atitude" width="852" height="480" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/take-action.jpg 852w, https://guicarvalho.com.br/wp-content/uploads/2018/10/take-action-300x169.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/take-action-768x433.jpg 768w" sizes="(max-width: 852px) 100vw, 852px" /></p>
+<h2>Tá, Mas o Que Fazer?</h2>
+<p>A pergunte é: o que te impede de buscar seu equilíbrio emocional, de buscar entender a si próprio e entender um pouco mais de como nossa cabeça funciona?</p>
+<p>Se acha que isso faz sentido para ti e você tem algum plano de saúde, possivelmente seu plano cobre esse tipo de terapia.</p>
+<p>E se você não tiver a opção de plano de saúde, sempre existe a opção de pagar de forma particular, quando você mesmo arca com os custos. Se achar caro, coloque numa balança o que vale mais: o seu dinheiro ou sua saúde emocional, paz interior e auto conhecimento. E claro, não deixe de cogitar ter um plano de saúde também.</p>
+<p>Outra dica é a prática de Yoga e Meditação que fazem uma diferença enorme no equilíbrio da mente, mas esses dois temas já dariam outra postagem por si só.</p>
+<p>Sou muito grato a todos os terapeutas que me ajudaram quando eu precisei. Sem eles, hoje certamente não teria alcançado várias de minhas grandes conquistas.</p>
+<p style="text-align: center;">***</p>
+<p>Segundo o dicionário da lingua portuguesa Michaelis, normal é o que é regular, conforme a norma, habitual, usual, o padrão, o comum.</p>
+<p>E para dizer a verdade, não me considero uma pessoa tão normal assim, e eu gosto disso.</p>
+<p>Sofrer é uma questão de escolha, e a vida é muito curta para escolhermos sofrer ao invés de aproveita-la como ela merece ser.</p>
+<p><img loading="lazy" class="size-full wp-image-639" src="https://guicarvalho.com.br/wp-content/uploads/2018/10/doors-yellow.jpg" alt="Porta Amarela" width="960" height="512" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/10/doors-yellow.jpg 960w, https://guicarvalho.com.br/wp-content/uploads/2018/10/doors-yellow-300x160.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/10/doors-yellow-768x410.jpg 768w" sizes="(max-width: 960px) 100vw, 960px" /></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/viva/psicologo-e-so-para-doidos/">Psicólogo é só para doidos</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/viva/psicologo-e-so-para-doidos/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>O Preço da Mídia Gratuita</title>
+		<link>https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/</link>
+					<comments>https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/#comments</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 30 Sep 2018 23:33:26 +0000</pubDate>
+				<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Geral]]></category>
+		<category><![CDATA[Viva]]></category>
+		<category><![CDATA[Desenvolvimento Pessoal]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=565</guid>
+
+					<description><![CDATA[<p>A TV aberta e redes sociais "gratuitas" possuem uma influência muito mais forte em nossa vida do que imaginamos.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/">O Preço da Mídia Gratuita</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>O Valor da Publicidade</h2>
+<p>Os canais abertos de televisão brasileira nos são entregues sem que precisemos pagar com dinheiro por eles. Mas, de alguma forma eles ganham dinheiro, né? E muito! Muito mesmo. Mais do que você pode imaginar.</p>
+<p>A estratégia aparentemente é simples: os canais abertos disponibilizam frações de intervalos comerciais entre as programações de entretenimento oferecidas, podendo uma propaganda de 30 segundos chegar a custar R$ 600.000,00 (isso mesmo, você leu certo, <strong>seiscentos mil reais </strong>em <strong>30 segundos</strong>). Apenas como exemplo, esse é o valor do intervalo comercial do Fantástico, nas noites de domingo pela rede Globo, segundo os <a href="http://www.bastidoresdatv.com.br/televisao/saiba-quanto-custa-anunciar-nas-emissoras-de-tv-do-brasil-no-mes-de-agosto-2" target="_blank" rel="noopener">Bastidores da TV</a>.</p>
+<p>Mas aí, basta pensarmos um pouco. Por que alguma empresa, com diretores em sã consciência, iria investir esse valor tão alto em 30 segundos (ou mais) de publicidade para mídias gratuitas?</p>
+<p>Claramente por que o retorno compensa. É como se a empresa contratasse alguém para bater na porta e tentar vender algo para 1 milhão e 400 mil residências ao mesmo tempo, porém de uma forma muito mais eficiente, prática e barata. Falar sobre a rentabilidade da publicidade na TV já daria outra postagem por si só, mas esse não é o foco agora.</p>
+<p>Com as mídias sociais, a regra é a mesma. Não precisamos pagar nada para usufruir dos recursos de Facebook e Instagram por exemplo e, em troca, somos constantemente expostos a publicidades. Publicidades estas que são custeadas por empresas terceiras com valores bem variados, mas também podendo ser bem altos quanto os da TV aberta.</p>
+<p>O ponto que quero chegar é: será mesmo que esses são negócios que acontecem apenas entre as empresas e nós somos beneficiados sem algum ônus qualquer?</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-579 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/we-want-you.png" alt="Eu quero você" width="775" height="389" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/we-want-you.png 775w, https://guicarvalho.com.br/wp-content/uploads/2018/09/we-want-you-300x151.png 300w, https://guicarvalho.com.br/wp-content/uploads/2018/09/we-want-you-768x385.png 768w" sizes="(max-width: 775px) 100vw, 775px" /></p>
+<h2>Pagamento Sem Dinheiro</h2>
+<p>Bom, a resposta é: não.</p>
+<p>O telespectador e os usuários de redes sociais pagam sim, mas de uma forma diferente. O pagamento é com a atenção dada quase de forma involuntária às propagandas e, para as emissoras e empresas de redes sociais cobrarem tão caro, o que entregamos a eles deve ser muito valioso, né? E é mesmo.</p>
+<p>Ao ficarmos rolando a linha do tempo do Instagram, a do Facebook ou ao assistirmos a TV, nós entregamos nosso tempo e nos deixamos ser influenciados. Tudo o que vemos ali é absorvido de alguma maneira pela nossa mente e, com o tempo, esse conteúdo vai moldando nosso subconsciente. Por fim, tudo isso acaba influenciando em nossas ações.</p>
+<p>Uma prova disso é que existe uma relação muito grande entre pessoas que vêem TV e outras mídias que expõem publicidades com o grau de consumismo delas próprias. As propagandas são feitas embasadas em muitos estudos para entrarem e permanecerem em nosso subconsciente de modo a criar em nós mesmos a necessidade de comprar o que está sendo oferecido. E esse impacto é muito maior nas crianças por exemplo, por causa da baixo senso crítico próprio que possuem.</p>
+<p><img loading="lazy" class="size-full wp-image-580 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/kids-and-TV.jpg" alt="Crianças e a TV" width="2039" height="933" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/kids-and-TV.jpg 2039w, https://guicarvalho.com.br/wp-content/uploads/2018/09/kids-and-TV-300x137.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/09/kids-and-TV-768x351.jpg 768w, https://guicarvalho.com.br/wp-content/uploads/2018/09/kids-and-TV-1024x469.jpg 1024w" sizes="(max-width: 2039px) 100vw, 2039px" /></p>
+<p>O especialista Affonso Henriques Nunes fala um pouco mais a respeito disso <a href="http://www.revistaseletronicas.fiamfaam.br/index.php/recicofi/article/viewFile/123/212" target="_blank" rel="noopener">em seu artigo</a>, e a leitura deste é quase um tapa na cara.</p>
+<blockquote><p>&#8220;O que inquieta é que estes processos circulem livremente entre o público infantil sem que enfrentem resistência. A escola tem dificuldades de lidar com a potência midiática e com o processo crescente de alienação pelo consumo.&#8221;</p></blockquote>
+<p>É ilusão acharmos que a transmissão de TV e redes sociais são gratuitos, pois o pagamento pode inclusive ser com dinheiro, porém de forma indireta. Uma vez sendo influenciada, a pessoa tenderá a consumir mais e gastar mais do seu dinheiro com a necessidade criada pela mídia comercial.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-581 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/sedentary-lifestyle.png" alt="Estilo de vida sedentário" width="916" height="497" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/sedentary-lifestyle.png 916w, https://guicarvalho.com.br/wp-content/uploads/2018/09/sedentary-lifestyle-300x163.png 300w, https://guicarvalho.com.br/wp-content/uploads/2018/09/sedentary-lifestyle-768x417.png 768w" sizes="(max-width: 916px) 100vw, 916px" /></p>
+<h2>A TV, o Smartphone e o Sedentarismo</h2>
+<p>Também no <a href="http://www.revistaseletronicas.fiamfaam.br/index.php/recicofi/article/viewFile/123/212" target="_blank" rel="noopener">artigo</a> do Affonso, ele cita o seguinte.</p>
+<blockquote><p>&#8220;A televisão também influencia a saúde pública ao afetar os hábitos alimentares de crianças, adolescentes e jovens e tende a torná-los mais sedentários. As taxas de obesidade dessa população crescem na Europa desde a década de 1970. &#8220;</p></blockquote>
+<p>A facilidade de chegar em casa e ficar largado na frente da TV e com o celular na mão para passar o tempo é tão grande que acabamos por preferir isso ao invés de procurar outras atividades a realizar, principalmente algo que remeta a atividades físicas. Isso é um perigo para saúde.</p>
+<p>Mas a pergunta que fica no ar é: será que estamos consciente do tempo que gastamos na frente redes sociais e/ou uma TV?</p>
+<p>Segundo uma <a href="https://g1.globo.com/economia/midia-e-marketing/noticia/tv-e-o-meio-preferido-por-63-dos-brasileiros-para-se-informar-e-internet-por-26-diz-pesquisa.ghtml" target="_blank" rel="noopener">pesquisa realizada pela própria rede Globo</a>, com dados de 2016, o brasileiro gasta em torno de 4 horas e 30min por dia na frente de uma TV. Isso dá mais de 30h por semana ou mais de 5 dias completos por mês. É muita coisa!</p>
+<p>O portal <a href="https://www.socialmediatoday.com/" target="_blank" rel="noopener">Social Media Today</a> publicou em janeiro de 2017 <a href="https://www.socialmediatoday.com/marketing/how-much-time-do-people-spend-social-media-infographic" target="_blank" rel="noopener">um infográfico com algumas estatísticas interessantes</a>.</p>
+<p><a href="https://www.socialmediatoday.com/marketing/how-much-time-do-people-spend-social-media-infographic" target="_blank" rel="noopener"><img loading="lazy" class="size-full wp-image-566 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/inforgrafic-social-media.png" alt="Infográfico Mídia Social" width="622" height="1310" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/inforgrafic-social-media.png 622w, https://guicarvalho.com.br/wp-content/uploads/2018/09/inforgrafic-social-media-142x300.png 142w, https://guicarvalho.com.br/wp-content/uploads/2018/09/inforgrafic-social-media-486x1024.png 486w" sizes="(max-width: 622px) 100vw, 622px" /></a></p>
+<p>Segundo a pesquisa, seguindo estatísticas médias de longevidade, um ser humano gasta quase <strong>8 anos</strong> da vida só assistindo TV e em torno de <strong>5 anos</strong> nas redes sociais.</p>
+<p>É de assustar.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-582 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/garbage-in-out.jpg" alt="Lixo que entra, lixo que sai" width="842" height="595" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/garbage-in-out.jpg 842w, https://guicarvalho.com.br/wp-content/uploads/2018/09/garbage-in-out-300x212.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/09/garbage-in-out-768x543.jpg 768w" sizes="(max-width: 842px) 100vw, 842px" /></p>
+<h2>A Matemática da Autoestima</h2>
+<p>Minha maior crítica aqui na verdade é quantidade de publicidade e de informações negativas que é absorvida diante de TV ou internet. Quanto mais publicidade você se expõe, maior a tendência de querer consumir mais e, quanto mais informação negativa você absorve, mais negativo você será.</p>
+<p>Se vemos muitas coisas boas, nossa mente acaba sendo moldada por coisas boas. Se vemos muitas coisas ruins, nossa mente é moldada por coisas ruins. A conta é bem simples aqui.</p>
+<p>Por isso é importante termos cuidado, pois a TV e até as redes sociais (Facebook, Instagram, etc) podem se tornar uma grande cilada para nossa valiosa autoestima.</p>
+<p>&nbsp;</p>
+<h2>Remando Contra a Maré</h2>
+<p>Se você assiste bastante TV ou fica boa parte do tempo ocioso em redes sociais, conseguiria ficar uma semana sem isso e ao invés, fazer coisas que gosta ou, melhor ainda, começar algo novo?</p>
+<p>Ler um livro, andar de bicicleta, fazer um passeio, planejar uma viagem, tirar fotos, tocar um instrumento musical, encontrar com amigos, ligar para alguém que não fala a tempo, subir um mirante, nadar, estudar algo novo, dar aquela corridinha, cozinhar, escrever no seu blog que está a um ano parado (ops), etc.</p>
+<p>Só tenho um alerta caso aceite o desafio: pode ser que você queira vender sua TV depois de algum tempo. Risos.</p>
+<p><img loading="lazy" class="size-full wp-image-583 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2018/09/challenge-accepted.jpg" alt="Desafio Aceito" width="1920" height="1200" srcset="https://guicarvalho.com.br/wp-content/uploads/2018/09/challenge-accepted.jpg 1920w, https://guicarvalho.com.br/wp-content/uploads/2018/09/challenge-accepted-300x188.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2018/09/challenge-accepted-768x480.jpg 768w, https://guicarvalho.com.br/wp-content/uploads/2018/09/challenge-accepted-1024x640.jpg 1024w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/">O Preço da Mídia Gratuita</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/geral/o-preco-da-midia-gratuita/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Um dia de bátima</title>
+		<link>https://guicarvalho.com.br/br/presepadas/um-dia-de-batima/</link>
+					<comments>https://guicarvalho.com.br/br/presepadas/um-dia-de-batima/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Thu, 02 Nov 2017 21:58:22 +0000</pubDate>
+				<category><![CDATA[Casos de Sucesso]]></category>
+		<category><![CDATA[Presepadas]]></category>
+		<category><![CDATA[batima]]></category>
+		<category><![CDATA[UFV]]></category>
+		<category><![CDATA[vicosa]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=542</guid>
+
+					<description><![CDATA[<p>Sabe aquela idiotice que te diverte? Dentre várias, uma das minhas foi me vestir de Batman e sair fazendo arte pela universidade, em Viçosa/MG. </p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/presepadas/um-dia-de-batima/">Um dia de bátima</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Em 2012 fui convidado pelo blog <a href="http://viciosa.com.br" target="_blank" rel="noopener">Viciosa.com.br</a> para fazer essa bela divulgação da festa Mais Louco que o Batman, que ocorreu no mesmo ano na cidade de Viçosa, MG.</p>
+<p>Daí então, eu apenas acordei mais cedo em um sábado, fui a casa do Gustavo Soares (dono do blog) e me deparei com as fantasias todas prontas e toda uma equipe de maquiagem e filmagem prontas para trabalhar.</p>
+<p>Alguns pensam que eu estava bêbado para gravar isso, mas quem me conhece bem sabe que eu não preciso beber para gravar um vídeo desses. Risos. Até por que eu estava dirigindo no início da filmagem.</p>
+<p>E foi bem divertido filmar isso.</p>
+<p>Além disso, lembro que ficamos de 23h da noite até 5h da manhã editando os vários vídeos de umas 4 câmeras para chegar no resultado abaixo. Na edição confesso que estávamos bebendo. Risos.</p>
+<p>Por fim, o vídeo funcionou. Conseguimos divulgar bem a festa com cerca de 5.000 views no YouTube em um mês e eu e o Gustavo ainda ganhamos o camarote da festa como recompensa.</p>
+<p>E para quem pensa que eu não tinha o que fazer, eu quase não aceitei o convite por que eu estava para me formar tinha minha última prova de Física 3 para fazer algumas semanas a frente, mas a vontade de fazer uma presepada falou mais alto. E não só fiz, mas como passei na prova e me formei no mesmo ano! o/</p>
+<p>O resultado do vídeo foi isso aí, ó. <img src="https://s.w.org/images/core/emoji/13.0.1/72x72/1f642.png" alt="🙂" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p>
+<p><!--
+<video autoplay="autoplay" controls="controls" width="100%" height="auto">
+<source src="http://files.guicarvalho.com.br/videos/um_dia_de_batima.mp4" type="video/mp4" />
+</video>
+--><br />
+<iframe src="https://player.vimeo.com/video/243288000" width="800" height="500" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/presepadas/um-dia-de-batima/">Um dia de bátima</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/presepadas/um-dia-de-batima/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		<enclosure url="http://files.guicarvalho.com.br/videos/um_dia_de_batima.mp4" length="179338238" type="video/mp4" />
+
+			</item>
+		<item>
+		<title>Invictus: O poema que inspirou Nelson Mandela</title>
+		<link>https://guicarvalho.com.br/br/inspiracao/invictus-o-poema-que-inspirou-nelson-mandela/</link>
+					<comments>https://guicarvalho.com.br/br/inspiracao/invictus-o-poema-que-inspirou-nelson-mandela/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 23 Apr 2017 23:42:50 +0000</pubDate>
+				<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Inspiração]]></category>
+		<category><![CDATA[Viva]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=508</guid>
+
+					<description><![CDATA[<p>A história de um pequeno poema em um pedaço de papel que fez a diferença na vida de Nelson Mandela durante seus 27 anos de prisão. </p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/inspiracao/invictus-o-poema-que-inspirou-nelson-mandela/">Invictus: O poema que inspirou Nelson Mandela</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<blockquote><p>Fora da noite que me cobre,<br />
+Negra como um poço de polo à polo,<br />
+Eu agradeço aos Deuses independente do que eles sejam<br />
+Pela minha alma inconquistável.</p>
+<p>Na queda das circunstâncias,<br />
+Não hesitei nem chorei alto.<br />
+Sob a batida do acaso<br />
+Minha cabeça está ensanguentada, porém erguida.</p>
+<p>Além deste lugar de ira e lágrimas<br />
+Assustador mas o Horror das sombras,<br />
+E ainda a ameaça dos anos<br />
+Me encontra e me econtrará sem medo.</p>
+<p>Não importa quão estreito os portões,<br />
+Quão carregado de castigos o caminho,<br />
+Eu sou o mestre do meu destino:<br />
+Eu sou o capitão da minha alma.</p></blockquote>
+<p>Este é um poema vitoriano chamado Invictus, escrito por um poeta inglês chamado Willian Ernest Henley em 1875 e publicado em 1888. Aproximadamente um século depois de sua publicação, este poema ganhou um destaque maior por causa de uma grande influência no destino de Nelson Mandela.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-511" src="https://guicarvalho.com.br/wp-content/uploads/2017/04/prison.jpg" alt="Prisão" width="800" height="331" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/04/prison.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2017/04/prison-300x124.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/04/prison-768x318.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>Um terço da vida na prisão</h2>
+<p>Depois de se formar em Direito em Joanesburgo, na África do Sul, Mandela se envolveu fortemente com políticas nacionalistas e em 1961 liderou um plano de sabotagem contra o governo. No ano seguinte, ele foi preso sendo acusado de conspiração.</p>
+<p>Sua prisão perdurou por aproximadamente 27 anos e, durante todo o tempo de prisão, ele possuía consigo esse poema escrito em um pedaço de papel. Certamente não foram anos fáceis em sua vida, mas esse pedaço de papel com um pequeno poema de 103 palavras foi uma de suas grandes inspirações para aguentar tanto tempo atrás das grades.</p>
+<p>Após ser solto em 1990, Nelson liderou o fim do Apartheid e em 1994, com a primeira eleição multi-racial ele se tornou o primeiro presidente negro da história.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-516" src="https://guicarvalho.com.br/wp-content/uploads/2017/04/invictus-filme.jpg" alt="Invictus - O Filme" width="1148" height="630" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/04/invictus-filme.jpg 1148w, https://guicarvalho.com.br/wp-content/uploads/2017/04/invictus-filme-300x165.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/04/invictus-filme-768x421.jpg 768w, https://guicarvalho.com.br/wp-content/uploads/2017/04/invictus-filme-1024x562.jpg 1024w" sizes="(max-width: 1148px) 100vw, 1148px" /></p>
+<h2>Um trecho da história nos cinemas</h2>
+<p>Em dezembro de 2009 foi lançado um <a href="https://en.wikipedia.org/wiki/Invictus_(film)" target="_blank" rel="noopener noreferrer">filme </a>com o mesmo nome do poema, Invictus, estrelando Morgan Freeman e Matt Damon. O filme relata a história de como Mandela conseguiu inspirar a seleção de Rugby da África do Sul a vencer o campeonato mundial do ano de 1995, considerando que o time vinha passando por grandes dificuldades e perdendo inúmeras partidas em sequência.</p>
+<p>&nbsp;</p>
+<h2>Palavras Originais</h2>
+<p>Abaixo, segue a versão original em inglês, pois a versão acima em português foi traduzida por mim mesmo, de acordo como o interpretei.</p>
+<blockquote><p>Out of the night that covers me,<br />
+Black as the pit from pole to pole,<br />
+I thank whatever gods may be<br />
+For my unconquerable soul.</p>
+<p>In the fell clutch of circumstance<br />
+I have not winced nor cried aloud.<br />
+Under the bludgeoning of chance<br />
+My head is bloody, but unbowed.</p>
+<p>Beyond this place of wrath and tears<br />
+Looms but the Horror of the Shade,<br />
+And yet the menace of the years<br />
+Finds, and shall find me, unafraid.</p>
+<p>It matters not how strait the gate,<br />
+How charged with punishments the scroll,<br />
+I am the master of my fate:<br />
+I am the captain of my soul.</p></blockquote>
+<p>Em minha opinião, esse poema expressa algumas abordagens em que eu acredito muito. Uma delas é de que nós mesmos somos os donos do nosso próprio destino. Não depende de mais ninguém a não ser de nós mesmos para chegarmos onde gostaríamos de chegar, conquistarmos o que quisermos conquistar, sermos quem quisermos ser.</p>
+<p>Além disso, nenhuma grande conquista é alcançada sem grandes dificuldades e problemas durante o caminho. E a solução disso está em apenas uma palavra: Resiliência!</p>
+<p>Eu costumo a dizer que a vida é como se fosse um jogo em que as regras mudam o tempo todo. Por causa disso, você tem apenas duas opções, se adaptar ou sofrer.</p>
+<p>A pergunta que não quer calar é: até quando você está disposto a se levantar diante de suas quedas continuar a busca por seus sonhos?</p>
+<p><img loading="lazy" class="size-full wp-image-513 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2017/04/nelson-mandela.jpg" alt="Nelson Mandela" width="630" height="260" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/04/nelson-mandela.jpg 630w, https://guicarvalho.com.br/wp-content/uploads/2017/04/nelson-mandela-300x124.jpg 300w" sizes="(max-width: 630px) 100vw, 630px" /></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/inspiracao/invictus-o-poema-que-inspirou-nelson-mandela/">Invictus: O poema que inspirou Nelson Mandela</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/inspiracao/invictus-o-poema-que-inspirou-nelson-mandela/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>As pequenas grandes hipóteses do dia a dia</title>
+		<link>https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/</link>
+					<comments>https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/#comments</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sun, 19 Feb 2017 16:08:59 +0000</pubDate>
+				<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Geral]]></category>
+		<category><![CDATA[Inspiração]]></category>
+		<category><![CDATA[Liderança]]></category>
+		<category><![CDATA[Princípios Básicos]]></category>
+		<category><![CDATA[Viva]]></category>
+		<category><![CDATA[Desenvolvimento Pessoal]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=490</guid>
+
+					<description><![CDATA[<p>Uma boa dica para saber como encarar as centenas de hipóteses diárias que criamos em nossas cabeças.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/">As pequenas grandes hipóteses do dia a dia</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2>A arte de criar possibilidades</h2>
+<p>Uma das atitudes psicológicas mais naturais do ser humano é a criação de hipóteses em cima de qualquer coisa. E não existem restrições, o que é fantástico!</p>
+<p>Toda pesquisa científica, todo modelo de negócio, todo sonho concebido é baseado em hipóteses, possibilidades. Daí em diante, após muito trabalho, as hipóteses dão lugar à validação da mesma ou até mesmo a confirmação de que ela não é válida.</p>
+<p>No caso de pesquisas científicas por exemplo, a pesquisa pode ser um sucesso por confirmar que uma hipótese não é verdadeira.</p>
+<p>No entanto, muitas vezes nós utilizamos premissas e possibilidades de uma forma um tanto quanto negativa.</p>
+<p>O namorado que manda mensagem de boa noite todos os dias e no dia que não manda ela pensa que ele está a traindo, o colega de trabalho que um dia chegou e não conversou muito como o de costume e as pessoas já pensam que ele é um antissocial e não está mais engajado no serviço, o amigo que não pôde ir na sua festa de aniversário e logo você já pensa que ele não tem consideração alguma por você, antes mesmo de perguntar o que aconteceu.</p>
+<p>São inúmeras hipóteses que são criadas e consideradas no dia a dia. Muitas vezes geram discórdias que de certa forma poderiam até ser evitadas.</p>
+<p>O ponto é que, seguindo os exemplos acima, será que essas hipóteses são sempre reais? Será que não existem outras hipóteses que possam ser positivas? Ou melhor, será que ir atrás da verdade não seria mais interessante?</p>
+<p>Afinal, um namorado pode não mandar mensagem de boa noite por que ele está traindo sua namorada ou simplesmente por que ele estava lendo um livro e pegou no sono. Um colega de trabalho pode simplesmente estar se sentindo mal, ou estar passando por um momento difícil de sua vida e um amigo pode ter recebido uma visita em cima da hora ou ter tido seu carro roubado e não pôde ir ao seu aniversário.</p>
+<p>As possibilidades são infinitas, tanto para o lado positivo quanto pro negativo.</p>
+<p>Tá, mas então não devemos criar hipóteses?</p>
+<p>Em minha opinião, o problema não está em criar hipóteses, mas sim em saber interpretá-las.</p>
+<p>Assim como consta no <a href="https://www.priberam.pt/DLPO/hipotese" target="_blank" rel="noopener">dicionário Priberam</a>, uma hipótese é nada mais que uma suposição de algo que é possível, ou seja, pode ser verdade ou não.</p>
+<p>O problema real em minha opinião é que muitas pessoas acabam assumindo hipóteses como verdades absolutas e, na maioria das vezes, sem mesmo perceberem isso.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-495" src="https://guicarvalho.com.br/wp-content/uploads/2017/02/homem-pensando.jpg" alt="Homem Pensando" width="800" height="306" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/02/homem-pensando.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2017/02/homem-pensando-300x115.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/02/homem-pensando-768x294.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>Um pouco de estatística</h2>
+<p>Durante a faculdade fiz uma disciplina de estatística que me ajudou a ter uma interpretação melhor em cima de hipóteses e probabilidades.</p>
+<p>O fato é que, não é porque existe a possibilidade que deveremos criar toda a expetativa do mundo.</p>
+<p>É como se você apostasse 2 reais em um bilhete da Mega-Sena da virada e não conseguisse nem dormir de tanta ansiedade pela possibilidade de ganhar milhões de reais.</p>
+<p>A estatística afirma que a possibilidade de você ganhar é quase zero.</p>
+<p>Só para ilustrar, de acordo com uma <a href="http://g1.globo.com/natal-e-ano-novo/2013/noticia/2013/12/confira-probabilidades-de-acertar-na-mega-sena-da-virada.html" target="_blank" rel="noopener">matéria do G1</a>, a chance de se ter ganhado a Mega da Virada de 2013 com apenas uma aposta de R$ 2,00 foi de 1 em 50.063.860, o que dá algo próximo de 0,000002%, ou seja, praticamente zero.</p>
+<p>Esse é um dos motivos que eu prefiro juntar o dinheiro que eu gastaria na Mega-Sena e investir em cerveja, por que a probabilidade de eu receber as cervejas em troca do dinheiro e me realizar com elas está certamente acima de 90%.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-496" src="https://guicarvalho.com.br/wp-content/uploads/2017/02/fofoca.jpg" alt="Fofoca" width="800" height="392" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/02/fofoca.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2017/02/fofoca-300x147.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/02/fofoca-768x376.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>Receita para se fazer fofoca</h2>
+<p>Para se fazer uma boa fofoca, pegue uma hipótese sobre alguém e espalhe para o máximo de pessoas que puder.</p>
+<p>Infelizmente isso é o que ainda acontece muito e inúmeras vezes acaba gerando situações desconfortáveis e complicadas para quem é o “protagonista” da fofoca.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-497" src="https://guicarvalho.com.br/wp-content/uploads/2017/02/barney-true-story.jpg" alt="Barney True Story" width="800" height="382" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/02/barney-true-story.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2017/02/barney-true-story-300x143.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/02/barney-true-story-768x367.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h2>E se trabalhássemos com verdades ao invés de apenas hipóteses?</h2>
+<p>Eis um caminho que tenho feito muito esforço para seguir.</p>
+<p>E se, ao invés de apenas criar suas hipóteses, você as validasse?</p>
+<p>É uma pergunta bem familiar para quem já leu o livro <a href="https://www.skoob.com.br/a-startup-enxuta-233484ed261030.html" target="_blank" rel="noopener">Lean Startup (ou Startup Enxuta)</a> do Eric Ries.</p>
+<p>Se está achando que alguém está magoado com você, procure a pessoa e converse com ela. As vezes ela está chateada por algo muito simples que pode ser resolvido com uma boa conversa ou pode ser que nem seja com você.</p>
+<p>Se seu colega de trabalho parece bem, não seria interessante procura-lo e perguntar se ele está bem? Quem sabe ele está passando por um momento difícil e não precisa apenas de um ombro amigo?</p>
+<p>Uma boa comunicação com uma pitada de raciocínio lógico costuma a resolver tudo.</p>
+<p>Quanto aos relacionamentos, é onde a questão costuma a ser mais acentuada e por isso a recomendação é mais forte. E a recomendação é:</p>
+<blockquote><p>Se você não tem prova concreta de que algo errado está acontecendo, então não está acontecendo algo de errado.</p></blockquote>
+<p>E isso não vale só para relacionamentos, mas para qualquer situação.</p>
+<p>Uma vez que você entende e aplica essa ideia, a vida se torna incomensuravelmente mais simples.</p>
+<p>Não viva um mundo de fantasias e ilusões da sua própria cabeça. Viva o mundo real, baseado em verdades e fatos concretos. As pessoas ao seu redor irão inconscientemente te agradecer muito, inclusive você mesmo.</p>
+<p>&nbsp;</p>
+<p><figure id="attachment_494" aria-describedby="caption-attachment-494" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" class="size-full wp-image-494" src="https://guicarvalho.com.br/wp-content/uploads/2017/02/but-if-not.jpg" alt="Mas e se não?" width="800" height="533" srcset="https://guicarvalho.com.br/wp-content/uploads/2017/02/but-if-not.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2017/02/but-if-not-300x200.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2017/02/but-if-not-768x512.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-494" class="wp-caption-text">Mas e se não?</figcaption></figure></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/">As pequenas grandes hipóteses do dia a dia</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/geral/as-pequenas-grandes-hipoteses-do-dia-dia/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>O que te impede de aprender outro idioma?</title>
+		<link>https://guicarvalho.com.br/br/idiomas/o-que-te-impede-de-aprender-outro-idioma/</link>
+					<comments>https://guicarvalho.com.br/br/idiomas/o-que-te-impede-de-aprender-outro-idioma/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Mon, 19 Dec 2016 23:04:29 +0000</pubDate>
+				<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Idiomas]]></category>
+		<category><![CDATA[Viagens]]></category>
+		<category><![CDATA[idioma]]></category>
+		<category><![CDATA[inglês]]></category>
+		<category><![CDATA[intercâmbio]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=437</guid>
+
+					<description><![CDATA[<p>Muitos de nós sonhamos em dominar um segundo idioma, mas para isso as vezes é preciso aprender lições que não existem em um livro de gramática sequer.</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/idiomas/o-que-te-impede-de-aprender-outro-idioma/">O que te impede de aprender outro idioma?</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h3>O mito do segundo idioma</h3>
+<p>Um grande sonho de muitas pessoas, principalmente de vários de nós brasileiros, é o de se ter um segundo idioma fluente. Me atrevo a dizer que grande parte pensa primeiramente no inglês, principalmente por este ser praticamente o mais utilizado entre diferentes países ao redor do mundo e também por que é um dos mais fáceis de se aprender.</p>
+<p>No entanto, aqui no Brasil não é muito necessário ter um segundo idioma, visto que o português já resolve quase tudo que precisamos e os estrangeiros que residem aqui acabam por conseguir falar português, mesmo este não sendo dos mais fáceis de se aprender.</p>
+<p>De acordo com o jornal <a href="http://oglobo.globo.com/economia/emprego/brasileiros-nao-sabem-falar-ingles-apenas-5-dominam-idioma-6239142" target="_blank">O Globo</a>, apenas 5% dos brasileiros são considerados fluente em inglês, por exemplo. De fato, são poucos os brasileiros que realmente tem a necessidade de utilizar de um segundo idioma para um fim real (seja profissional ou pessoal).</p>
+<p>Naturalmente, a opção mais comum que nós temos enquanto permanecemos aqui no Brasil são as famosas escolas de idiomas que oferecem duas ou três horas de aula por semana e costumam a cobrar um valor bem considerável por isso.</p>
+<p>O ponto é, será que essas aulas são suficientes para tornar uma pessoa fluente em um idioma?</p>
+<p>A resposta exata eu não sei afirmar, mas em minha opinião essas aulas não são suficientes, principalmente por que é necessário uma enorme quantidade de prática para que uma pessoa possa desenvolver um outro idioma.</p>
+<p>As aulas ajudam sim a dar um norte, dar uma base para que a pessoa aprenda a teoria e tenha a condição de praticar o idioma em outras situações. No entanto, penso que ir as aulas ainda não é tudo. No <a href="#faca-um-intercambio">item 5</a> da lista abaixo falarei um pouco mais a respeito.</p>
+<p>Pensando nisso, gostaria de deixar aqui algumas dicas baseadas em minha própria experiência com meu segundo idioma.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-463 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/saia-de-sua-zona-de-conforto.png" alt="Saia da sua zona de conforto" width="800" height="342" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/saia-de-sua-zona-de-conforto.png 800w, https://guicarvalho.com.br/wp-content/uploads/2016/12/saia-de-sua-zona-de-conforto-300x128.png 300w, https://guicarvalho.com.br/wp-content/uploads/2016/12/saia-de-sua-zona-de-conforto-768x328.png 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h3>1. Saia da zona de conforto</h3>
+<p>Quando temos a opção de escolher entre nosso idioma nativo ou o segundo idioma, é muito mais agradável e confortável conversar em seu idioma nativo do que no segundo idioma. No entanto, não é o seu idioma nativo que você precisa praticar, mas o idioma extra.</p>
+<p>Note que, pensar na situação de escolher entre o idioma extra ou o nativo é diferente de realmente vivenciar esse momento. No pensamento é muito fácil escolher o inglês, mas na hora que você se sente agoniado por não conseguir expressar a sua ideia, se a outra pessoa entende português você vai ter uma vontade incomensurável de continuar o papo em português. No caso, supondo que um brasileiro esteja aprendendo o idioma inglês.</p>
+<p>A dica é: insista em continuar no desconforto e continuar a conversa no outro idioma!</p>
+<p>Além disso, troque todos os seus dispositivos para o novo idioma (celular, computador, tablet, etc). No início é um pouco chato, mas aos poucos você vai aprendendo a lidar com as novas palavras.</p>
+<p>Eu me divirto horrores quando meu GPS começa a me dar coordenadas em espanhol, por exemplo. E de quebra, ainda da pra treinar um pouco o ouvido.</p>
+<p>Veja vídeos na internet com a legenda no mesmo idioma (exemplo: áudio em inglês com legenda em inglês) ou, de preferência, sem legenda alguma! Dessa forma você vai ser obrigado a prestar atenção no que as pessoas estão falando no filme, seriado, documentário, etc.</p>
+<p>Procure ler coisas no idioma (blogs, livros, textos em geral). Em minha opinião, essa é inclusive a melhor forma de se começar, pois a leitura é uma das habilidades mais fáceis de se adquirir.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-455 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/homem-com-raiva.jpg" alt="Homem com raiva" width="790" height="316" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/homem-com-raiva.jpg 790w, https://guicarvalho.com.br/wp-content/uploads/2016/12/homem-com-raiva-300x120.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2016/12/homem-com-raiva-768x307.jpg 768w" sizes="(max-width: 790px) 100vw, 790px" /></p>
+<h3>2. Evite as pessoas que te corrigem o tempo todo</h3>
+<p>Sabe aquela pessoa que te corrige sempre enquanto você está conversando com ela utilizando o seu idioma extra? Apesar de ela saber que você está aprendendo, que está se esforçando e as vezes até sabe que você está estudando, a pessoa insiste em te interromper e corrigir o tempo todo enquanto você só gostaria de expressar a sua mensagem.</p>
+<p>A dica é: fuja dessa pessoa, ela é muito chata!</p>
+<p>A comunicação é estabelecida quando você é capaz de expressar a sua mensagem para uma ou mais pessoas e também quando você consegue entendê-la(s). Só isso.</p>
+<p>Muitas vezes a pessoa te entende, sabe o que você quer dizer e ainda insiste em te corrigir, mesmo percebendo que você acha isso muito irritante.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-460 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/old-man.jpg" alt="Homem Idoso Assustado" width="500" height="400" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/old-man.jpg 500w, https://guicarvalho.com.br/wp-content/uploads/2016/12/old-man-300x240.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" /></p>
+<h3>3. Sabe essa pessoa chata citada acima? É muito importante que você não se torne uma delas</h3>
+<p>Vamos lá, sem hipocrisia, né.</p>
+<p>Se alguém esta conversando com você utilizando um segundo idioma dela e você consegue captar a mensagem, ignore os erros de pronúncia e gramática. Se a pessoa quiser um feedback sobre a sua própria utilização do idioma, ela vai te pedir.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-470 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/fale-o-maximo-que-puder.jpg" alt="Fale o máximo que puder" width="553" height="369" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/fale-o-maximo-que-puder.jpg 553w, https://guicarvalho.com.br/wp-content/uploads/2016/12/fale-o-maximo-que-puder-300x200.jpg 300w" sizes="(max-width: 553px) 100vw, 553px" /></p>
+<h3>4. A regra é: fale, fale bastante, fale muito, fale o máximo que puder, independente se estiver certo ou estiver errado</h3>
+<p>Uma verdade é que nós mesmos somos capazes de perceber a maioria dos nossos erros logo após falarmos algo de errado em algum idioma que estamos aprendendo.</p>
+<p>Outro fato a respeito é que as pessoas mais desinibidas adquirem resultados mais rápidos ao se aprender um novo idioma, justamente por que não tem muita vergonha de falar algo errado. Por isso, acabam praticando muito e conseguindo evoluir mais rapidamente do que as pessoas mais tímidas e retraídas.</p>
+<p>E se você se considera uma pessoa tímida ou retraída, não pense que aprender um novo idioma está fora de seu alcance. Cada um possui a sua própria curva de aprendizado, uns aprendem mais rápido e outros mais devagar. A questão é que todos nós somos capazes de aprender se respeitarmos as nossas próprias limitações e, de preferência, lutarmos contra a nossa zona de conforto e quebrar nossos próprios recordes.</p>
+<p>Em resumo, assim como qualquer outra habilidade que você gostaria de adquirir, no idioma extra a regra não é diferente. É preciso praticar, e praticar muito!</p>
+<p>E quando eu digo que é para falar muito, isso não quer dizer que você deve fazer um monólogo com alguma pessoa, mas sim desenvolver uma conversa equilibrada, onde você fala bastante e também escuta bastante.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-471 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/va-conhecer-em-outros-paises-2.jpg" alt="Conheça outros países" width="800" height="283" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/va-conhecer-em-outros-paises-2.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2016/12/va-conhecer-em-outros-paises-2-300x106.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2016/12/va-conhecer-em-outros-paises-2-768x272.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h3 id="faca-um-intercambio">5. Se possível, vá morar num país cujo o qual o seu idioma nativo é o mesmo em que você gostaria de aprender</h3>
+<p>Vamos pensar em alguns números bem simbólicos.</p>
+<p>Se você faz duas aulas de idioma por semana, cada uma de uma hora, isso daria aí uma aproximação de 8 horas de prática por mês e 96 horas de prática por ano.</p>
+<p>No caso de morar em país em que você não tem outra opção a não ser utilizar o idioma local, vamos supor por baixo que você precise utilizar o idioma durante 8h por dia. Em apenas 12 dias você pratica o que você iria praticar durante todo o ano apenas nas aulas de inglês. Entende a diferença?</p>
+<p>Importante frisar que as aulas de idiomas são interessantes sim! O meu ponto é que, de fato, somente elas não são suficientes. É preciso ir além das aulas para desenvolver bem as habilidades de um novo idioma.</p>
+<p>Infelizmente nem todos têm essa oportunidade ou condição financeira de realizar um intercâmbio. Mas e aí? O que faço então?</p>
+<p>Lembrem-se que hoje temos a internet. Hoje é possível fazer cadastro em grandes redes sociais (como <a href="https://www.duolingo.com/" target="_blank">Duolingo</a>, <a href="https://www.busuu.com/pt/" target="_blank">Busuu</a>, <a href="http://www.myhappyplanet.com/" target="_blank">My Happy Planet</a>, <a href="https://lmgtfy.com/?q=rede+social+de+idiomas" target="_blank">etc</a>.) e interagir com pessoas ao redor do mundo inteiro com o mesmo objetivo que o seu: praticar um idioma, seja ele qual for!</p>
+<p>Além disso, é possível hospedar pessoas de diferentes nacionalidades em sua casa através das rede social <a href="https://www.couchsurfing.com/" target="_blank">Couchsurfing </a>ou até mesmo pelo <a href="https://pt.airbnb.com" target="_blank">Airbnb</a>. Essas são possibilidades incríveis de obter experiências diferentes. É como se você fizesse um intercâmbio sem sair de casa.</p>
+<p>Só peço que lembre-se de desistir de preconceitos e aprender a lidar com diferenças. Em caso contrário, esse tipo de experiência certamente não é indicado para você.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-467 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/peixe-voando.jpg" alt="Peixe Voando" width="800" height="306" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/peixe-voando.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2016/12/peixe-voando-300x115.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2016/12/peixe-voando-768x294.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<h3>6. De nada vale muita boa vontade sem atitude</h3>
+<p>Concluindo, para realmente se aprender um novo idioma, basta apenas um pouco de planejamento e o mais importante: atitude, muita atitude. Não existe objetivo que se realiza ou sonho que se concretiza sem atitudes serem tomadas.</p>
+<p>Ah, e se você tem dúvidas quanto ao seu nível atual em algum idioma, tente contar uma piada para alguém nesse idioma. Se a pessoa rir, você realmente já tem um bom conhecimento no mesmo. Risos.</p>
+<p>&nbsp;</p>
+<p><img loading="lazy" class="size-full wp-image-444 aligncenter" src="https://guicarvalho.com.br/wp-content/uploads/2016/12/bebe-aprendendo-espanhol.jpg" alt="Conhecimento nunca é demais" width="595" height="335" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/12/bebe-aprendendo-espanhol.jpg 595w, https://guicarvalho.com.br/wp-content/uploads/2016/12/bebe-aprendendo-espanhol-300x169.jpg 300w" sizes="(max-width: 595px) 100vw, 595px" /></p>
+<p style="text-align: center;">Conhecimento nunca é demais</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/idiomas/o-que-te-impede-de-aprender-outro-idioma/">O que te impede de aprender outro idioma?</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/idiomas/o-que-te-impede-de-aprender-outro-idioma/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Aumentando sua auto-confiança em apenas 2 minutos</title>
+		<link>https://guicarvalho.com.br/br/coaching/aumentando-sua-auto-confianca-em-apenas-2-minutos/</link>
+					<comments>https://guicarvalho.com.br/br/coaching/aumentando-sua-auto-confianca-em-apenas-2-minutos/#respond</comments>
+		
+		<dc:creator><![CDATA[Guilherme Carvalho]]></dc:creator>
+		<pubDate>Sat, 22 Oct 2016 19:27:41 +0000</pubDate>
+				<category><![CDATA[Casos de Sucesso]]></category>
+		<category><![CDATA[Coaching]]></category>
+		<category><![CDATA[Inspiração]]></category>
+		<category><![CDATA[Viva]]></category>
+		<category><![CDATA[Desenvolvimento Pessoal]]></category>
+		<category><![CDATA[Linguagem Corporal]]></category>
+		<category><![CDATA[Posição de Herói]]></category>
+		<guid isPermaLink="false">https://guicarvalho.com.br/?p=422</guid>
+
+					<description><![CDATA[<p>Já não é difícil de acreditar que o nosso corpo expõe parte de nossos pensamentos através de gestos. Mas e o contrário, será que vale também?</p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/coaching/aumentando-sua-auto-confianca-em-apenas-2-minutos/">Aumentando sua auto-confiança em apenas 2 minutos</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h3>A força da linguagem corporal</h3>
+<p>Uma coisa que inocentemente é comum de se acreditar, principalmente na fase da adolescência, é que tudo o que pensamos e não falamos é segredo nosso e só nós mesmos sabemos. E baseando-se nessa premissa, muitas vezes surgem as mentiras e omissões.</p>
+<p>No entanto, apesar de não termos nada a respeito sendo ensinado nas escolas (ao menos na minha época ainda não tinha) existe uma linguagem diferente das linguagens verbais que normalmente aprendemos (Idiomas, Braille, Libras, etc.). Estou falando da <strong>Linguagem Corporal</strong>.</p>
+<p>A linguagem corporal é uma forma de comunicação não verbal, ou seja, não existe alfabeto, palavras, gramática, etc. Mas ainda por ser uma linguagem, é possível transparecer algum tipo de informação, geralmente através de gestos, posturas, expressões faciais, expressões dos olhos, entre outras formas similares.</p>
+<p>Esses estudos foram iniciados no século XIX por ninguém menos que <a href="https://pt.wikipedia.org/wiki/Charles_Darwin" target="_blank">Charles Darwin</a>, aquele mesmo da <a href="https://pt.wikipedia.org/wiki/S%C3%ADntese_evolutiva_moderna" target="_blank">Teoria da Evolução</a>. Ele inclusive publicou um livro chamado &#8220;<a href="https://www.skoob.com.br/a-expressao-das-emocoes-no-homem-e-nos-animais-5030ed6135.html" target="_blank">A expressão das emoções em homens e animais</a>&#8220;, demonstrando que animais também sentem raiva, medo ciúmes, todos manifestados pelas expressões corporais.</p>
+<p>Além disso, nesse livro ele defende que algumas de nossas expressões são resquícios herdados de antepassados primitivos, comuns ao homem e a outros animais. Ademais, ele afirma que muitas delas são inatas e não aprendidas, já que se repetem em homens das mais variadas culturas.</p>
+<p>Outro livro muito interessante a respeito e consideravelmente mais atual é o &#8220;<a href="https://www.skoob.com.br/livro/304ED412" target="_blank">Desvendando os segredos da linguagem corporal</a>&#8221; de Allan e Barbara Pease.</p>
+<p>Neste livro é possível de se aprender várias pequenas análises que podem te ajudar a entender um pouco do que está se passando dentro da cabeça das outras pessoas, mesmo que elas não se pronunciem verbalmente.</p>
+<p>Isso porque se a boca não fala, o corpo fala. E é involuntário.</p>
+<p>Um exemplo simples e atual são os famosos <a href="https://pt.wikipedia.org/wiki/Meme_(Internet)" target="_blank">memes na internet</a>, que não passam de uma linguagem corporal focada em expressões faciais. Ali é possível perceber a quantidade de informação que pode ser transmitida apenas em uma expressão facial.</p>
+<p><figure id="attachment_428" aria-describedby="caption-attachment-428" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" class="size-full wp-image-428" src="https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-obama.jpg" alt="Vladimir Putin e Barack Obama" width="800" height="400" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-obama.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-obama-300x150.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-obama-768x384.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-428" class="wp-caption-text">Esperado aperto de mão entre Vladimir Putin e Barack Obama</figcaption></figure></p>
+<h3>Aquela velha dúvida: o ovo ou a galinha?</h3>
+<p>Normalmente, nós somos tendenciados a precisar concretizar algo para depois acreditar que somos capazes de fazê-lo. O meu ponto é que, será que poderíamos inverter esse processo?</p>
+<p>E se a gente só acreditasse, mesmo com pouco ou nenhum dado real, provas ou ainda sem conquistas? Será que isso nos impulsionaria rumo ao objetivo final?</p>
+<p>Um dia minha mãe me disse que quando eu quiser conquistar um objetivo, se eu acreditar que conseguirei eu já estarei com 50% do caminho concluído.</p>
+<p>Daí então, comecei a perceber que a resposta é sim! Se conseguirmos acreditar antes de realizar, a chance da ideia se concretizar aumenta exponencialmente.</p>
+<h3>Uma prova científica: Alterando seu pensamento com sua postura</h3>
+<p>Como se sair melhor em um momento de stress, como entrevistas, reuniões, apresentações em público, um pedido de namoro, casamento, etc?</p>
+<p><a href="http://amycuddy.com/bio/" target="_blank">Amy Cuddy</a> é uma norte americana Ph.D. em Psicologia pela Universidade de Princeton, em Nova Jersey, e ela conseguiu provar isso com estudos científicos próprios.</p>
+<p>Recomento o vídeo dela no talk show T.E.D. abaixo de apenas 20 minutos.</p>
+<p>&nbsp;</p>
+<p style="text-align: center;"><iframe src="https://embed.ted.com/talks/amy_cuddy_your_body_language_shapes_who_you_are" width="854" height="480" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>&nbsp;</p>
+<p>Particularmente, eu já vi esse vídeo mais de dez vezes, e sempre me arrepio quando ela conta a história da vida dela.</p>
+<p>Mas voltando, o ponto é que: sim, é possível nos moldarmos na forma como gostaríamos de ser. Isso não é mito, mas sim fato. Tanto é real quanto é totalmente possível!</p>
+<p>O que não quer dizer necessariamente que seja fácil, assim como quase tudo na vida.</p>
+<blockquote><p>&#8220;Finja isso até você fazer isso. Finja isso até você se <strong>tornar</strong> isso!&#8221; &#8211; Amy Cuddy</p></blockquote>
+<p>E digo mais. Recentemente eu coloquei em prática essa ideia com processos seletivos em minha busca por emprego e confirmo mais uma vez: a teoria é real e funciona!</p>
+<p>Falo isso não só por que hoje estou empregado, mas principalmente por que eu saía das entrevistas com a consciência tranquila de que eu tinha conseguido ser eu mesmo, me colocado e me expressado da forma como eu gostaria. Logo, se eu não fosse aprovado, realmente seria por que a vaga não era mesmo para mim.</p>
+<p>Ainda no contexto, deixo também a recomendação de uma série de ficção baseada em análise de linguagem corporal que se chama &#8220;<a href="https://en.wikipedia.org/wiki/Lie_to_Me" target="_blank">Lie to me</a>&#8220;, protagonizada pelo ator <a href="https://en.wikipedia.org/wiki/Tim_Roth" target="_blank">Tim Hoth</a>.</p>
+<p>Na série ele é um investigador que utiliza de sua forte habilidade em analisar a linguagem corporal de suspeitos para investigar e solucionar crimes em seu distrito.</p>
+<p>Tenho falado para muitos amigos sobre o vídeo da Amy e, juntamente com essa postagem, tenho atendido ao pedido dela própria no fim de seu vídeo: o de divulgar essa descoberta feita por ela o máximo possível.</p>
+<p>Por isso, para finalizar, estendo então o pedido dela à você, por que a descoberta dela realmente é uma atitude muito simples e que pode fazer com que consigamos aumentar nossa chance de sucesso em situações de possível tensão.</p>
+<p><figure id="attachment_430" aria-describedby="caption-attachment-430" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" class="size-full wp-image-430" src="https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-cover.jpg" alt="O Corpo Fala" width="800" height="452" srcset="https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-cover.jpg 800w, https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-cover-300x170.jpg 300w, https://guicarvalho.com.br/wp-content/uploads/2016/10/linguagem-corporal-cover-768x434.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-430" class="wp-caption-text">Sim, o corpo fala.</figcaption></figure></p>
+<p>O post <a rel="nofollow" href="https://guicarvalho.com.br/br/coaching/aumentando-sua-auto-confianca-em-apenas-2-minutos/">Aumentando sua auto-confiança em apenas 2 minutos</a> apareceu primeiro em <a rel="nofollow" href="https://guicarvalho.com.br">Gui Carvalho Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://guicarvalho.com.br/br/coaching/aumentando-sua-auto-confianca-em-apenas-2-minutos/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

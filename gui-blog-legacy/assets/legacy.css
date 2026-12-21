@@ -1,0 +1,17 @@
+/* Additions for the static copy of guicarvalho.com.br. */
+
+/* parallax.js replacement: the header image is a fixed background */
+.parallax-window {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+@media (hover: none) {
+  /* iOS/Android ignore fixed backgrounds; scroll with the page instead */
+  .parallax-window { background-attachment: scroll; }
+}
+
+/* The Facebook/LinkedIn/Twitter widgets need their SDKs, which are not loaded */
+.fb-comments, .fb-comments-count { display: none; }
+
